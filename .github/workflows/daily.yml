@@ -1,0 +1,74 @@
+name: Daily guide check
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # every day, 03:30 UTC
+  workflow_dispatch:        # or run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # 1. Download 3 days of programmes for the channels in grab/wanted.tsv from the TV listings sites
+      - name: Get the iptv-org/epg grabber
+        run: git clone --depth 1 https://github.com/iptv-org/epg.git ../iptv-epg && cd ../iptv-epg && npm ci --no-audit --no-fund
+
+      - name: Grab guides
+        continue-on-error: true
+        run: |
+          python3 grab/make_channels.py ../iptv-epg
+          mkdir -p guides
+          cd ../iptv-epg
+          npm run grab --- --channels="$GITHUB_WORKSPACE/grab/channels.xml" --output="$GITHUB_WORKSPACE/guides/grabbed.xml" --days=3 --maxConnections=5 --timeout=30000
+          gzip -9 -f "$GITHUB_WORKSPACE/guides/grabbed.xml"
+          ls -la "$GITHUB_WORKSPACE/guides"
+
+      # 2. Look for guides for the channels that still have none, and add them to guide-map.tsv
+      - name: Look for new guides
+        run: python3 update.py
+
+      # 3. Publish today's grabbed guide on the "guides" branch (only the newest copy is kept)
+      - name: Publish grabbed guide
+        if: hashFiles('guides/grabbed.xml.gz') != ''
+        run: |
+          if [ "$(zcat guides/grabbed.xml.gz | grep -c '<programme')" -lt 100 ]; then
+            echo "Grab gave almost nothing, keeping yesterday's guide"; exit 0
+          fi
+          rm -rf /tmp/pub && mkdir /tmp/pub && cp guides/grabbed.xml.gz /tmp/pub/
+          cd /tmp/pub
+          git init -q -b guides
+          git config user.name "allstars-epg bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add grabbed.xml.gz
+          git commit -q -m "Guide $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" guides
+
+      - name: Save the updated lists
+        run: |
+          git config user.name "allstars-epg bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guide-map.tsv channels-without-epg.tsv report.md
+          if git diff --cached --quiet; then
+            echo "Nothing new today"
+          else
+            git commit -m "Daily guide check $(date -u +%Y-%m-%d)"
+            git push
+          fi

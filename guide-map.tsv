@@ -1,0 +1,752 @@
+# Extra TV guides for channels the usual guides miss (found 13 Dec 2026). group<TAB>channel<TAB>guide file<TAB>channel id in it
+Australia	10 HD	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	10Sydney.au
+Australia	ABC	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-wa
+Australia	SBS	https://i.mjh.nz/au/all/epg.xml.gz	mjh-sbs-sbst
+Australia	Seven	https://i.mjh.nz/au/all/epg.xml.gz	mjh-seven-per
+Australia	ABC Kids	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-kids
+Australia	ABC News	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-news
+Australia	SBS World Movies	https://i.mjh.nz/au/all/epg.xml.gz	mjh-sbs-4syd
+Australia	SBS Food	https://i.mjh.nz/au/all/epg.xml.gz	mjh-sbs-3syd
+Australia	NITV	https://i.mjh.nz/au/all/epg.xml.gz	mjh-sbs-5nsw
+Australia	7two	https://i.mjh.nz/au/all/epg.xml.gz	mjh-7two-ade
+Australia	7mate	https://i.mjh.nz/au/all/epg.xml.gz	mjh-7mate-ade
+Australia	7flix	https://i.mjh.nz/au/all/epg.xml.gz	mjh-7flix-syd
+Australia	Racing.com	https://i.mjh.nz/au/all/epg.xml.gz	mjh-racing-fast
+Australia	9Gem	https://i.mjh.nz/au/all/epg.xml.gz	mjh-gem-nsw
+Australia	9Go!	https://i.mjh.nz/au/all/epg.xml.gz	mjh-go-qld
+Australia	9Life	https://i.mjh.nz/au/all/epg.xml.gz	mjh-life-qld
+Australia	9Rush	https://i.mjh.nz/au/all/epg.xml.gz	mjh-rush-nsw
+Canada	CBC Toronto	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	CBC.Toronto.HD.ca2
+Canada	CBC News	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	CBC.News.Network.ca2
+Canada	ICI RDI	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	ICI.RDI.HD.ca2
+Canada	TVA	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	TVA.(Pacific).ca2
+Canada	Noovo	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Noovo.ca2
+Canada	Télé Québec	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	CIVM-DT.ca2
+Canada	Savoir Média	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Savoir.média.ca2
+Canada	ICI Montreal	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	CBFT-DT.ca2
+Ireland	TG4	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	TG4.HD.ie
+Ireland	Houses of the Oireachtas Channel	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	Oireachtas.TV.ie
+Ireland	RTÉ One	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	RTE.One.HD.ie
+Ireland	RTÉ2	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	RTE.Two.HD.ie
+Ireland	Virgin Media 1	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	Virgin.Media.One.HD.ie
+Ireland	Virgin Media 2	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	Virgin.Media.Two.HD.ie
+Ireland	Virgin Media 3	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	Virgin.Media.Three.HD.ie
+Ireland	Virgin Media 4	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	Virgin.Media.Four.HD.ie
+Ireland	RTE News	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	RTE.News.Now.ie
+UK	BBC One	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.Lon.HD.uk
+UK	BBC Scotland	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBCScotlandHD.uk
+UK	Pop	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-664e9f11e8824b0c34762789
+UK	TalkTV	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	TalkRadio.(TalkTV).uk
+UK	Bloomberg TV	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	Bloomberg.HD.uk
+UK	NHK World Japan	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	NHK.World.HD.uk
+UK	Arirang World	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	Arirang.TV.HD.uk
+UK	BBC Radio 1	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R1.uk
+UK	BBC Radio 2	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R2.uk
+UK	BBC Radio 3	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R3.uk
+UK	BBC Radio 4	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R4.FM.uk
+UK	BBC Radio 5 Live	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R5L.uk
+UK	BBC Radio 6 Music	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.6.Music.uk
+UK	BBC Radio 1Xtra	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R1X.uk
+UK	BBC Radio 4 Extra	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R4.Ex.uk
+UK	BBC Radio 5 Sports Extra	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.R5SX.uk
+UK	BBC Asian Network	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.Asian.uk
+UK	BBC World Service	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.WS.uk
+USA	Retro TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	RETRO.us2
+USA	Stadium	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Stadium.plex
+USA	Biz TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Biz.TV.us2
+USA	Heartland	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Heartland.plex
+USA	Rev'n	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	RevN.us2
+USA	NBC News	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.NBC.News.NOW.plex
+USA	Reuters TV	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	DEBD4900001QV
+USA	Drybar Comedy	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CAAJ3400013EH
+USA	Cheddar	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Cheddar.us2
+USA	Court TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Court.TV.us2
+USA	WeatherNation	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Weather.Nation.TV.HD.us2
+USA	America's Voice	https://i.mjh.nz/Roku/all.xml.gz	d748045d77105901b8e25fcc34aa9e2f
+USA	Newsmax TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Newsmax.TV.HD.us2
+USA	America TeVe	https://i.mjh.nz/Roku/all.xml.gz	0e9a0d968d225a3eb93784404f7edadf
+Movies	FilmRise Movies	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.FilmRise.Free.Movies.plex
+Movies	FilmRise Sci-Fi	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.FilmRise.Sci-Fi.plex
+Movies	Action Hollywood Movies	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Action.Hollywood.Movies.plex
+Movies	24 Hour Free Movies	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.24.Hour.Free.Movies.plex
+Movies	AMC Thrillers	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.AMC.Thrillers.plex
+Movies	Charge!	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	CHARGE!.us2
+Movies	CINDIE TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Cindie.TV.plex
+Movies	Cine Romantico	https://i.mjh.nz/Roku/all.xml.gz	79eb3a43680e5a9f9689fee074502a3b
+Movies	Cinevault Westerns	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.CINEVAULT:.Westerns.plex
+Movies	Classic Cinema	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Classic.Cinema.plex
+Movies	Ebony TV by Lionsgate	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Ebony.TV.by.Lionsgate.plex
+Movies	FrightFlix	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.FrightFlix.plex
+Movies	Gravitas Movies	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Gravitas.Movies.plex
+Movies	Grjngo Western Movies	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Grjngo.-.Western.Movies.plex
+Movies	Hallmark Movies & More	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Hallmark.Movies.&.More.plex
+Movies	HBO (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	HBO.(Pacific).us2
+Movies	HBO Hits	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	HBO.Hits.us2
+Movies	HerSphere	https://i.mjh.nz/Roku/all.xml.gz	1b5062d4ed345baeaceb0f0777057d2e
+Movies	Lifetime Movies	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	GB37000067A
+Movies	Made In Hollywood	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Made.In.Hollywood.plex
+Movies	Maverick Black Cinema	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Maverick.Black.Cinema.plex
+Movies	Movies!	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Movies!.us2
+Movies	Movies! KPVM-LD	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Movies!.us2
+Movies	MovieSphere	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.MOVIESPHERE.plex
+Movies	MovieSphere AU	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.MOVIESPHERE.plex
+Movies	MovieSphere UK	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.MOVIESPHERE.plex
+Movies	MovieSphere Gold WFXT	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	MovieSphere.Gold.us2
+Movies	MyTime Movie Network East	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.MyTime.Movie.Network.plex
+Movies	NEW K.MOVIES	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.NEW.K.MOVIES.plex
+Movies	Nolly Africa	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-64b1e1217d4037206787f384
+Movies	OuterSphere	https://i.mjh.nz/Roku/all.xml.gz	e6d36fc89adf1de07aa090ec5669e0ca
+Movies	PBS Retro	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.PBS.Retro.plex
+Movies	Pure Flix TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Pure.Flix.TV.us2
+Movies	Retro TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	RETRO.us2
+Movies	Scares by Shudder	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Scares.by.Shudder.us2
+Movies	The Archive	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	The.Archive.us2
+Movies	The Carol Burnett Show	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.The.Carol.Burnett.Show.plex
+Movies	Watch it Scream!	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Watch.it.SCREAM.plex
+Movies	wedotv Movies UK	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN330000528
+Movies	Wu Tang Collection	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Wu.Tang.Collection.plex
+News	CGTN	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	CGTN.au
+News	NBC News NOW	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.NBC.News.NOW.plex
+News	Reuters	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	DEBD4900001QV
+News	CBC News Network	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	CBC.News.Network.ca2
+News	India Today	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	India.Today.in
+News	Scripps News	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Scripps.News.us2
+News	USA Today	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.USA.TODAY.plex
+News	ABC News (Australia)	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-news
+News	ABP News	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN4600012BD
+News	America's Voice	https://i.mjh.nz/Roku/all.xml.gz	d748045d77105901b8e25fcc34aa9e2f
+News	BBC News Africa	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.NEWS.HD.uk
+News	BBC News South Asia	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.NEWS.HD.uk
+News	Bharat Express	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Bharat.Express.in
+News	Bilyonaryo News Channel	https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz	Bilyonaryo.News.Channel.ph
+News	CBS News Baltimore	https://i.mjh.nz/Roku/all.xml.gz	a3b212829dd85675bf997edc25a40a73
+News	CBS News Bay Area	https://i.mjh.nz/Roku/all.xml.gz	8a5a455185bb504694df6689035f6f14
+News	CBS News Boston	https://i.mjh.nz/Roku/all.xml.gz	73a2f0c10aa1523dabb9d1e470425566
+News	CBS News Chicago	https://i.mjh.nz/Roku/all.xml.gz	8fec7a48bdc959d7b1a91d27e3ffbb0b
+News	CBS News Colorado	https://i.mjh.nz/Roku/all.xml.gz	50e00e5cbec45dbfa5fcbd1f7122d19b
+News	CBS News Detroit	https://i.mjh.nz/Roku/all.xml.gz	4dae849c49ba5724bc485566e89fd46a
+News	CBS News Los Angeles	https://i.mjh.nz/Roku/all.xml.gz	e3fa9982ac3c555298eb72fcb3ffd8a4
+News	CBS News Miami	https://i.mjh.nz/Roku/all.xml.gz	b7fc60ea3d8d539d8ac0998e9c76b97c
+News	CBS News Minnesota	https://i.mjh.nz/Roku/all.xml.gz	fa83022cd5f654938a558ec37b93d752
+News	CBS News New York	https://i.mjh.nz/Roku/all.xml.gz	41d5a59655975c379aff0ea4c729313e
+News	CBS News Pittsburgh	https://i.mjh.nz/Roku/all.xml.gz	15e9b249ce4d508b88972380003f9032
+News	CBS News Sacramento	https://i.mjh.nz/Roku/all.xml.gz	c3174023eb705f3d870d4ad2411de5f3
+News	CNA (Singapore)	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	CNA.(HD).sg
+News	CNN Headlines	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.CNN.Headlines.plex
+News	CNN International	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	CNN.International.us2
+News	CNN International North America	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	CNN.International.us2
+News	CNN News 18	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	CNN.NEWS.18.in
+News	CNN Originals	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.CNN.Originals.plex
+News	CVR English	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	CVR.English.in
+News	Fox News Channel	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Fox.News.Channel.HD.us2
+News	Fox News Radio	https://epgshare01.online/epgshare01/epg_ripper_AUDACY1.xml.gz	Fox.News.Radio.us
+News	Fox Sports News	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	FoxSportsNews.au
+News	France 24 English	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	FRANCE24.au
+News	Free Speech TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Free.Speech.TV.us2
+News	Hornbill TV	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Hornbill.TV.in
+News	LiveNOW from FOX	https://i.mjh.nz/Roku/all.xml.gz	f9c0d48b540a55dcb98b04d2cc8abf25
+News	Local Now	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Local.Now.us2
+News	Mirror Now	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Mirror.Now.in
+News	MS NOW	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	MS.NOW.HD.us2
+News	NDTV	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	INBC2800001D8
+News	News9Live	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	INBD25000021N
+News	News12 Bronx	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	News.12.Bronx.us2
+News	News12 Brooklyn	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	News.12.Brooklyn.us2
+News	News12 Hudson Valley	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	News.12.Hudson.Valley.us2
+News	News12 Long Island	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	News.12.Long.Island.us2
+News	News12 New Jersey	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	News.12.New.Jersey.us2
+News	News12 New York	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.News.12.New.York.plex
+News	News12 Westchester	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	News.12.Westchester.us2
+News	News24	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	News24.au
+News	News24 World	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	News24World.au
+News	Newsmax 2	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Newsmax2.plex
+News	Newsmax 2 KPVM-LD	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Newsmax2.plex
+News	Newsmax TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Newsmax.TV.HD.us2
+News	NewsWorld	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.NewsWorld.be
+News	NewsX	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	News.X.in
+News	NewsX World	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	News.X.World.in
+News	Newsy	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Newsy.us2
+News	OAN Plus	https://i.mjh.nz/Roku/all.xml.gz	e29e205ea1fb529f996ad862a2d6724e
+News	OAN Plus KPVM-LD	https://i.mjh.nz/Roku/all.xml.gz	e29e205ea1fb529f996ad862a2d6724e
+News	Republic TV	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	INBA4900020A5
+News	Salem News Channel	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Salem.News.Channel.us2
+News	The First TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	The.First.us2
+News	Times Now	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Times.NOW.in
+News	TODAY All Day	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.TODAY.All.Day.plex
+News	Trailers UK	https://i.mjh.nz/Plex/all.xml.gz	6430aa45fc3be5947780904e-6720049929bcfe7b69d4feff
+News	WION	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Wion.in
+Business	Bloomberg TV+	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Bloomberg.TV+.be
+Business	Yahoo! Finance	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Yahoo.Finance.plex
+Business	Moconomy	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ATBA15000088F
+Business	Bloomberg Originals	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Bloomberg.Originals.plex
+Business	Bloomberg Originals SD	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Bloomberg.Originals.plex
+Business	Bloomberg TV +	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Bloomberg.TV+.be
+Business	BNN Bloomberg	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	BNN.Bloomberg.ca2
+Business	CGTN Global Biz	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.CGTN.Global.Biz.be
+Business	CNBC Asia HD	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	CNBC.Asia.sg
+Business	CNBC TV18	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	INBD1300008ZY
+Business	CNBC TV18 Prime HD	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	CNBC.TV18.Prime.in
+Business	ET Now	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	ET.Now.in
+Business	Fox Business Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Fox.Business.HD.us2
+Business	NDTV Profit	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	NDTV.Profit.in
+Music	3ABN Praise Him Music Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	3ABN.Praise.Him.Music.us2
+Music	AXS TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	AXS.TV.us2
+Music	Deluxe Rap	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ATBD3800001SY
+Music	Juice TV	https://i.mjh.nz/nz/epg.xml.gz	mjh-mood-1290
+Music	Movie Music by Stingray	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Movie.Music.by.Stingray.plex
+Music	NEW K-POP	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.NEW.K-POP.plex
+Music	Qello Concerts by Stingray	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Qello.Concerts.by.Stingray.be
+Music	Qwest TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Qwest.TV.plex
+Music	Stingray Cityscapes	https://i.mjh.nz/Roku/all.xml.gz	73991aa61267bcc005a855c7b6303afc
+Music	Stingray Classic Rock	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Classic.Rock.ca2
+Music	Stingray Classica	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CA400005W4
+Music	Stingray Cozy Cafe	https://i.mjh.nz/Roku/all.xml.gz	f8f717f72440fb688192f83faa71a8ab
+Music	Stingray DJAZZ	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Stingray.DJAZZ.plex
+Music	Stingray Easy Listening	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Easy.Listening.ca2
+Music	Stingray Flashback 70's	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Flashback.’70s.ca2
+Music	Stingray Hit List	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Hit.List.ca2
+Music	Stingray Hot Country	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Hot.Country.ca2
+Music	Stingray Jukebox Oldies	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Jukebox.Oldies.ca2
+Music	Stingray Karaoke	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Stingray.Karaoke.plex
+Music	Stingray Naturescape	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Stingray.Naturescape.be
+Music	Stingray Nothin' But 90s	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Nothin’.but.’90s.ca2
+Music	Stingray Pop Adult	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Pop.Adult.ca2
+Music	Stingray Remember the 80s	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Remember.the.’80s.ca2
+Music	Stingray Romance Latino	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABD1200035WW
+Music	Stingray Smooth Jazz	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.Smooth.Jazz.ca2
+Music	Stingray Soul Storm	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Stingray.Soul.Storm.plex
+Music	Stingray The Spa	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Stingray.The.Spa.ca2
+Music	Stingray Today's K-Pop	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABD1200034DU
+Music	Stingray Today's Latin Pop	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABD1200027JL
+Music	Trace Africa	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	TRACE.Africa.za
+Music	Trace Gospel Nigeria and East Africa	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	Trace.Gospel.za
+Music	Trace Jama	https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz	Trace.Jama.ng
+Music	Trace Mziki	https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz	TRACE.Mziki.ng
+Music	Trace Naija	https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz	TRACE.Naija.ng
+Music	Trace UK	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-66be8cd4871131188099527e
+Music	Trace Urban	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	TRACE.URBAN.HD.za
+Music	Trace Urban HD	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	TRACE.URBAN.HD.za
+Music	Trace Urban International HD	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	TRACE.URBAN.HD.za
+Music	Vevo 2K	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.2K.us2
+Music	Vevo '70s	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.70s.us2
+Music	Vevo '80s	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.80s.us2
+Music	Vevo '90s	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.90s.us2
+Music	Vevo Hip Hop	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.Hip-Hop.us2
+Music	Vevo Latino	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.Latino.us2
+Music	Vevo Pop	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.Pop.us2
+Music	Vevo R&B	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Vevo.R.andB.us2
+Documentary & science	NatureTime	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Nature.Time.be
+Documentary & science	Adventure Earth	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-6533e9b1df3ccc650a965646
+Documentary & science	Autentic History	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	GB3200005SO
+Documentary & science	BBC Earth Turkiye	https://i.mjh.nz/Roku/all.xml.gz	41a03e0853d45c06bdfdedc5d26b78d8
+Documentary & science	BBC Earth US	https://i.mjh.nz/Roku/all.xml.gz	41a03e0853d45c06bdfdedc5d26b78d8
+Documentary & science	BritBox Mysteries	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.BritBox.Mysteries.plex
+Documentary & science	CGTN Documentary	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	CGTN-Documentary.sg
+Documentary & science	China Travel	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.China.Travel.be
+Documentary & science	CNA Originals	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.CNA.Originals.be
+Documentary & science	Court TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Court.TV.us2
+Documentary & science	Create	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Create.us2
+Documentary & science	Create WMPT	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Create.us2
+Documentary & science	Crime 360	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-6a2ebc83e11aec3ec320becc
+Documentary & science	Curiosity NOW EN	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Curiosity.NOW.plex
+Documentary & science	Danger TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	DangerTV.us2
+Documentary & science	Dateline 24/7	https://i.mjh.nz/Roku/all.xml.gz	18c5f5feae8855baba4d1ccfd75be3db
+Documentary & science	Deadly Women	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Deadly.Women.be
+Documentary & science	Discovering China	https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz	Discovering.China.distro
+Documentary & science	DocuBay TV	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN8000186A
+Documentary & science	Documentary+	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Documentary+.plex
+Documentary & science	EBS HD	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	KRBC40000010R
+Documentary & science	Fox Soul	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	FOX.SOUL.us2
+Documentary & science	Get.factual	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Get.Factual.plex
+Documentary & science	History Hit	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-5f74cf83ffbe690040689f50
+Documentary & science	History TV18 HD	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	History.TV18.SD.in
+Documentary & science	INWILD	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	GBBA220000751
+Documentary & science	InWonder	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.INWONDER.plex
+Documentary & science	Knowledge Network	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Knowledge.Network.ca2
+Documentary & science	Law & Crime	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Law.and.Crime.us2
+Documentary & science	Love Pets	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Love.Pets.plex
+Documentary & science	Love The Planet	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ITBC4700003GR
+Documentary & science	Lucky Dog	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	AT1100006NI
+Documentary & science	MagellanTV Now	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	MagellanTV.Now.us2
+Documentary & science	MBC America	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	MBC.America.us2
+Documentary & science	Med.TV	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Med.TV.be
+Documentary & science	Military History	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Military.History.Channel.us2
+Documentary & science	NatureTime AU	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Nature.Time.be
+Documentary & science	NatureTime UK	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Nature.Time.be
+Documentary & science	NHK World-Japan	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	NHKWorld-Japan.au
+Documentary & science	NHK World-Japan HD	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	NHKWorld-Japan.au
+Documentary & science	PBS Kids	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	PBS.KIDS.HD.us2
+Documentary & science	Popular Science	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Popular.Science.plex
+Documentary & science	Reelz Famous & Infamous	https://i.mjh.nz/Roku/all.xml.gz	8abbea29b86a5a5da299c7ef2e288cab
+Documentary & science	The Nest	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	The.Nest.us2
+Documentary & science	Unidentified	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Unidentified.plex
+Documentary & science	WaterBear	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Waterbear.be
+Documentary & science	wedotv Big Stories	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN3300006TC
+Documentary & science	WildEarth	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	WildEarth.za
+Documentary & science	Wonder	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-5f74cf83ffbe690040689f4d
+Documentary & science	World Channel	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	WORLD.Channel.us2
+Sports	ACC Digital Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ACC.Digital.Network.us2
+Sports	ACL Cornhole TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.ACL.Cornhole.TV.plex
+Sports	American Ninja Warrior	https://i.mjh.nz/Roku/all.xml.gz	eec9d131b4095083a23c485d804c8b2d
+Sports	beIN Sports USA	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	beIN.Sports.USA.HD.us2
+Sports	beIN SPORTS XTRA	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.beIN.SPORTS.XTRA.plex
+Sports	Billiard TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Billiard.TV.us2
+Sports	CBS Sports Golazo Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	CBS.Sports.Golazo.Network.us2
+Sports	Cricket Gold	https://i.mjh.nz/au/all/epg.xml.gz	mjh-cricketgold-fast
+Sports	DraftKings Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	DraftKings.Network.us2
+Sports	ESPN8: The Ocho	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ESPN8.The.Ocho.us2
+Sports	ESPN (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ESPN.HD.us2
+Sports	Eurovision Sport	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-69c416084906b54471aab101
+Sports	FIFA+	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-66628c68346b86608532dbcf
+Sports	FIFA+ Women	https://i.mjh.nz/Roku/all.xml.gz	595e7677f706d48204fcb6d47300c622
+Sports	Fight Network	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Fight.Network.plex
+Sports	Fox Deportes	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Fox.Deportes.HD.us2
+Sports	FTF Sports	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.FTF.Sports.plex
+Sports	Fubo Sports Network	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Fubo.Sports.Network.plex
+Sports	FUEL TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.FUEL.TV.plex
+Sports	FUEL TV US	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.FUEL.TV.plex
+Sports	Glory Kickboxing Poland	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.GLORY.Kickboxing.be
+Sports	Hard Knocks	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Hard.Knocks.plex
+Sports	HBCU-GO Sports	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	HBCUGO.SPORTS.us2
+Sports	Marquee Sports Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Marquee.Sports.Network.HD.us2
+Sports	NBC Sports NOW	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	NBC.Sports.Now.us2
+Sports	NHL Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	NHL.Network.HD.us2
+Sports	Overtime	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Overtime.plex
+Sports	Pac-12 Insider	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Pac-12.Insider.plex
+Sports	PGA Tour	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.PGA.TOUR.plex
+Sports	Pickleball Now	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Pickleball.Now.in
+Sports	Pickleball TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.PickleballTV.plex
+Sports	RACER International	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.RACER.International.be
+Sports	Racer Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	RACER.Network.HD.us2
+Sports	Racer Select	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.RACER.Select.plex
+Sports	Sky Sports News (United Kingdom)	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	SkySp.News.HD.uk
+Sports	Slopes TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.SLOPES.plex
+Sports	Sports First TV	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Sports.First.TV.be
+Sports	SportsGrid	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	SportsGrid.us2
+Sports	Stadium	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Stadium.plex
+Sports	Strongman Champions League	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Strongman.Champions.League.be
+Sports	Swerve Combat	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Swerve.Combat.plex
+Sports	TAP Sports	https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz	Tap.Sports.ph
+Sports	Tennis Channel 2	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Tennis.Channel.2.plex
+Sports	Tennis Channel	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Tennis.Channel.HD.us2
+Sports	Trace Sport Stars	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN8000085E
+Sports	Trace Sport Stars SD	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN8000085E
+Sports	TSN The Ocho	https://i.mjh.nz/Plex/all.xml.gz	647f8d22a2fc3fadb4721685-6685bf522deb7f424133b087
+Sports	Unbeaten	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Unbeaten.plex
+Sports	Willow Sports	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Willow.Sports.plex
+Sports	World Poker Tour	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.World.Poker.Tour.be
+Sports	World Poker Tour Poland	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.World.Poker.Tour.be
+Sports	World Poker Tour UK	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.World.Poker.Tour.be
+Sports	XFC TV	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-621670feab2095ca85353ad4
+🎄 Christmas	Icon Film Channel Christmas Classics	https://i.mjh.nz/Plex/all.xml.gz	64305451fc3be5947773c339-656fabcfdbcce28c3a417417
+🎄 Christmas	Stingray Greatest Holiday Hits	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABD1200037BS
+Australia free-to-air	Seinfeld	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	Seinfeld.au
+Australia free-to-air	Real Emergency	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Real.Emergency.plex
+Australia free-to-air	BBC News	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	BBCNews.au
+Australia free-to-air	France 24	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	FRANCE24.au
+Australia free-to-air	euronews	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	Euronews.au
+Australia free-to-air	Dateline	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Dateline.plex
+Australia free-to-air	FIFA+	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.FIFA+.be
+Australia free-to-air	ABC Family	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-tv-plus
+Australia free-to-air	Sky Racing #1	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	SkyRacing1.au
+Australia free-to-air	Sky Racing #2	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	SkyRacing2.au
+Australia free-to-air	Bloomberg TV	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	Bloomberg.HD.uk
+Australia free-to-air	GOOD.	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	GOOD.au
+Entertainment	1KZN TV	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	1.KZN.za
+Entertainment	9Gem	https://i.mjh.nz/au/all/epg.xml.gz	mjh-gem-nsw
+Entertainment	9Go!	https://i.mjh.nz/au/all/epg.xml.gz	mjh-go-qld
+Entertainment	Ace TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ACE.TV.us2
+Entertainment	AfroLandTV	https://i.mjh.nz/Plex/all.xml.gz	6a1610bebdf296985fd95603-60e737a4ebef9d002c4d0a0c
+Entertainment	ALLBLK Gems	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.ALLBLK.Gems.plex
+Entertainment	American Crime Channel	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-671ab65359ad9a223f0a5dc3
+Entertainment	AsianCrush	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.AsianCrush.plex
+Entertainment	Best of Dr Phil	https://i.mjh.nz/Roku/all.xml.gz	6d4ae9d9d0df5122a0811cff961b24b2
+Entertainment	Bounce XL	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Bounce.XL.plex
+Entertainment	Circle	https://i.mjh.nz/Roku/all.xml.gz	f208a84047865b16820dd7110ec2e17f
+Entertainment	Comet	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Comet.us2
+Entertainment	E! Keeping Up	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.E!.Keeping.Up.plex
+Entertainment	El Rey	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	El.Rey.Network.us2
+Entertainment	Electric Now	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Electric.Now.plex
+Entertainment	FEVA TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.FEVA.TV.plex
+Entertainment	FXX	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	FXX.HD.(Pacific).us2
+Entertainment	Galxy TV	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-621672e42c2627c068e73ad8
+Entertainment	Game Show Central	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Game.Show.Central.plex
+Entertainment	Game Show Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Game.Show.Network.HD.us2
+Entertainment	Giallo	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IT9000081B
+Entertainment	Great Entertainment Television	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Great.Entertainment.Television.us2
+Entertainment	Grit Xtra	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Grit.Xtra.plex
+Entertainment	Heartland	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Heartland.plex
+Entertainment	Hi Dost!	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Hi.Dost!.in
+Entertainment	Hi-YAH!	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Hi-YAH!.plex
+Entertainment	HollyWire	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABC23000035R
+Entertainment	Impact Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Impact.Network.us2
+Entertainment	INSP	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	INSP.HD.us2
+Entertainment	ION Plus	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.ION.Plus.plex
+Entertainment	Justice Central.TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Justice.Central.HD.us2
+Entertainment	KCM	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN1600011DE
+Entertainment	KCM India	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IN1600011DE
+Entertainment	LATV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.LATV.plex
+Entertainment	Lifetime	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Lifetime.HD.us2
+Entertainment	Lone Star	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Lone.Star.plex
+Entertainment	Lone Star Poland	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Lone.Star.plex
+Entertainment	Midnight Pulp	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Midnight.Pulp.plex
+Entertainment	MTV (India) International	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	MTV.HD.in
+Entertainment	Mystery TV	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Mystery.TV.be
+Entertainment	NBC LX Home	https://i.mjh.nz/Roku/all.xml.gz	c37101187ab95eec8640657f6ae2a322
+Entertainment	NHK World Premium	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	NHK.World.Premium.sg
+Entertainment	Outlaw WGGS-TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Outlaw.plex
+Entertainment	People Are Awesome	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.People.Are.Awesome.be
+Entertainment	People Are Awesome Poland	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.People.Are.Awesome.be
+Entertainment	Pets.TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Pets.TV.HD.us2
+Entertainment	Rakuten Viki Poland	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Rakuten.Viki.plex
+Entertainment	Revry LatinX	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Revry.Latinx.plex
+Entertainment	Right Now TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Right.Now.TV.us2
+Entertainment	Roar	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ROAR.TV.us2
+Entertainment	Roar KOKI-TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ROAR.TV.us2
+Entertainment	Roar WTVF	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ROAR.TV.us2
+Entertainment	Soweto TV	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	Soweto.TV.za
+Entertainment	Stories by AMC	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Stories.by.AMC.us2
+Entertainment	The Graham Norton Show	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-68dcbb869beaa3a402966dba
+Entertainment	TMZ	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.TMZ.plex
+Entertainment	Tshwane TV	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	Tshwane.TV.za
+Entertainment	Wipeout Xtra	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.WipeoutXtra.plex
+Entertainment	Xplore TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Xplore.us2
+Entertainment	Zee One	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ATBA3300006WH
+Faith	3ABN Canada	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	3ABN.Canada.Network.ca2
+Faith	3ABN International	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	3ABN.International.Network.us2
+Faith	3ABN Proclaim! Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	3ABN.Proclaim.Network.us2
+Faith	Daystar TV	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Daystar.TV.be
+Faith	Firstlight	https://i.mjh.nz/nz/epg.xml.gz	mjh-firstlight
+Faith	GOD TV	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	GOD.Channel.uk
+Faith	Grace TV	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Grace.TV.in
+Faith	JBS	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	JBS.us2
+Faith	Joel Osteen Network	https://i.mjh.nz/Roku/all.xml.gz	e35e1503bdf85e0fbb406b4663137473
+Faith	Living Faith TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Living.Faith.Network.HD.us2
+Faith	TBN Inspire	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	TBN.Inspire.us2
+Faith	The Word Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	The.Word.Network.us2
+Cartoons & kids	3ABN Kids	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	3ABN.Kids.Network.us2
+Cartoons & kids	AMG TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	AMG.TV.us2
+Cartoons & kids	Animation+	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Animation+.plex
+Cartoons & kids	Baby Shark TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.BABY.SHARK.TV.plex
+Cartoons & kids	BabyFirst	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	BabyFirst.TV.us2
+Cartoons & kids	Brat TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Brat.TV.plex
+Cartoons & kids	Camp Spoopy	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Camp.Spoopy.plex
+Cartoons & kids	CBeebies (United Kingdom)	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	CBeebies.HD.uk
+Cartoons & kids	CBeebies (United Kingdom) HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	CBeebies.HD.uk
+Cartoons & kids	Disney Junior (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Disney.Junior.HD.us2
+Cartoons & kids	Disney XD (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Disney.XD.HD.us2
+Cartoons & kids	Dove Channel	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Dove.plex
+Cartoons & kids	ducktv	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CA3400004MA
+Cartoons & kids	Freeform	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Freeform.HD.us2
+Cartoons & kids	HappyKids	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABC2300017XX
+Cartoons & kids	Hasbro Legends	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Hasbro.Legends.plex
+Cartoons & kids	Kartoon Channel!	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Kartoon.Channel.us2
+Cartoons & kids	KidsFlix	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.KidsFlix.plex
+Cartoons & kids	Lego Channel	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABC230001363
+Cartoons & kids	MeTV Toons	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	MeTV.Toons.us2
+Cartoons & kids	Moonbug Kids	https://i.mjh.nz/Roku/all.xml.gz	b5cde121f98257329346020e2a60295a
+Cartoons & kids	Mr Bean Animated	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CA1700005X1
+Cartoons & kids	Naruto	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CA20000034S
+Cartoons & kids	Nickelodeon (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Nickelodeon.HD.us2
+Cartoons & kids	Ninja Kidz TV	https://i.mjh.nz/Roku/all.xml.gz	9dd23031622757d1944e4782b2a192ef
+Cartoons & kids	Pop Up	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-665e48c419c3bb1f606d86ab
+Cartoons & kids	Positiv TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Positiv.TV.us2
+Cartoons & kids	RetroCrush	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.RetroCrush.plex
+Cartoons & kids	Ryan and Friends	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Ryan.and.Friends.plex
+Cartoons & kids	Smurf TV	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-639b8d803f4612cc150a5721
+Cartoons & kids	Sonic TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Sonic.TV.plex
+Cartoons & kids	Super Simple Songs	https://i.mjh.nz/Roku/all.xml.gz	9aff620ece2457a3a7572886ecae0495
+Cartoons & kids	TeenNick (Israel)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ATAJ700004UZ
+Cartoons & kids	TeenNick (Poland)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ATAJ700004UZ
+Cartoons & kids	TeenNick (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Teen.Nick.us2
+Cartoons & kids	Teletubbies	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-6615522e50e81fa51eb0df61
+Cartoons & kids	TG Junior	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.TG.Junior.plex
+Cartoons & kids	The Pet Collective	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.The.Pet.Collective.be
+Cartoons & kids	The Pet Collective Australia	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.The.Pet.Collective.be
+Cartoons & kids	The Pet Collective India	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.The.Pet.Collective.be
+Cartoons & kids	The Pet Collective Mexico	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.The.Pet.Collective.be
+Cartoons & kids	The Pet Collective Poland	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.The.Pet.Collective.be
+Cartoons & kids	The Pet Collective Sweden	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.The.Pet.Collective.be
+Cartoons & kids	The Pet Collective UK	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.The.Pet.Collective.be
+Cartoons & kids	Tiny Pop	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-664e9fade8824b0c3476278b
+Cartoons & kids	ToonGoggles	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Toon.Goggles.plex
+Cartoons & kids	Watch it KID!	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-621672612c2627c068e73ad6
+Cartoons & kids	Yu-Gi-Oh!	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Yu-Gi-Oh!.be
+Cartoons & kids	ZooMoo	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	CABD1700003AY
+Local & other	AWE Plus	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	AWE.Plus.us2
+Local & other	AWE Plus KPVM-LD	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	AWE.Plus.us2
+Local & other	BBC One	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.Lon.HD.uk
+Local & other	BBC One Channel Islands	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.CI.HD.uk
+Local & other	BBC One East	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.EastHD.uk
+Local & other	BBC One East Midlands	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.E.Mid.HD.uk
+Local & other	BBC One East Midlands HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.E.Mid.HD.uk
+Local & other	BBC One North East & Cumbria	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.NE.and.C.HD.uk
+Local & other	BBC One North East & Cumbria HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.NE.and.C.HD.uk
+Local & other	BBC One North West	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.N.West.HD.uk
+Local & other	BBC One North West HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.N.West.HD.uk
+Local & other	BBC One Northern Ireland	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.NI.HD.uk
+Local & other	BBC One Northern Ireland HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.NI.HD.uk
+Local & other	BBC One Scotland	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.ScotHD.uk
+Local & other	BBC One Scotland HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.ScotHD.uk
+Local & other	BBC One South	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.Sth.HD.uk
+Local & other	BBC One South East	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.S.East.HD.uk
+Local & other	BBC One South West	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.S.West.HD.uk
+Local & other	BBC One Wales	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.Wal.HD.uk
+Local & other	BBC One West Midlands	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.WM.HD.uk
+Local & other	BBC One Yorkshire	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.Yorks.HD.uk
+Local & other	BBC One Yorkshire HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.Yorks.HD.uk
+Local & other	BBC Scotland	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBCScotlandHD.uk
+Local & other	BBC Two Northern Ireland	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.Two.NI.HD.uk
+Local & other	BBC Two Northern Ireland HD	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.Two.NI.HD.uk
+Local & other	BBC Two Wales	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.Two.Wal.HD.uk
+Local & other	Brit Asia TV	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.BritAsia.TV.be
+Local & other	Buzzfeed Unsolved	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.BuzzFeed.Unsolved.be
+Local & other	BYU TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	BYU-TV.us2
+Local & other	Cape Town TV	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	Cape.Town.TV.za
+Local & other	CHCO-TV	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	CHCO.ca2
+Local & other	Clarity 4K	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	USBA3800005NI
+Local & other	CTV (United States)	https://i.mjh.nz/Plex/all.xml.gz	647f8d22a2fc3fadb4721685-6685c2e02deb7f424133b08f
+Local & other	DD India	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	DD.India.in
+Local & other	DD Urdu	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	DD.urdu.in
+Local & other	EbS	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	KRBC40000010R
+Local & other	Homeful US	https://i.mjh.nz/Roku/all.xml.gz	9c7a717f25a15b9997c6e3fd5f43a1a6
+Local & other	ION Mystery	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ION.Mystery.us2
+Local & other	KBS TV	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	KR4600012CR
+Local & other	MBC	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	KRBC200005H6
+Local & other	Nove	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IT9000060Q
+Local & other	NTV (Canada) CJON-DT	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	NTV.HD.ca2
+Local & other	PixL TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	PixL.us2
+Local & other	Portlandia	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Portlandia.plex
+Local & other	Prime Asia TV	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Prime.Asia.TV.SD.ca2
+Local & other	Pursuit Channel	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Pursuit.Channel.us2
+Local & other	Rainbow Ruby	https://i.mjh.nz/Roku/all.xml.gz	85f1333ff9065bf2923c8fa5eee50036
+Local & other	Real America's Voice	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Real.Americas.Voice.us2
+Local & other	Real America's Voice KPVM-LD	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Real.Americas.Voice.us2
+Local & other	Real Wild	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-6a1609442476ab8600b1841c
+Local & other	Rev and Roll	https://i.mjh.nz/Roku/all.xml.gz	f1584888a8625b1abf77aecb4690abe0
+Local & other	RFD-TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	RFD.TV.HD.us2
+Local & other	SABC 1	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	SABC.1.HD.za
+Local & other	SABC 2	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	SABC.2.HD.za
+Local & other	SABC 3	https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz	SABC.3.HD.za
+Local & other	Samsung Wildlife	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	USBA3000043LH
+Local & other	Sangat TV	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	Sangat.uk
+Local & other	Shemaroo Bollywood	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Shemaroo.Bollywood.plex
+Local & other	Soundcity TV	https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz	Sound.City.ng
+Local & other	Spark TV Light & Love	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Spark.TV.Light.&.Love.plex
+Local & other	TBS	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	TBS.HD.us2
+Local & other	TBS West	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	TBS.HD.us2
+Local & other	TCT	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	TCT.us2
+Local & other	TechStorm	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	TechStorm.(HD).sg
+Local & other	The Hill TV	https://i.mjh.nz/Roku/all.xml.gz	8bfd3a488b59590eb2fa5602c2120168
+Local & other	TheGrio TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	The.Grio.HD.us2
+Local & other	TNA Wrestling Channel	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.TNA.Wrestling.Channel.be
+Local & other	TNT (United States) West	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	TNT.HD.(Pacific).us2
+Local & other	Tribeca Channel	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Tribeca.Channel.plex
+Local & other	True Crime Now	https://i.mjh.nz/Roku/all.xml.gz	4f4e0f3d9e1f5c8c9e627514fc5a071d
+Local & other	True History	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.True.History.plex
+Local & other	truTV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	truTV.HD.(Pacific).us2
+Local & other	truTV West	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	truTV.HD.(Pacific).us2
+Local & other	TV4 (United States)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	KRBD2700002IV
+Local & other	TVNZ 1	https://i.mjh.nz/nz/epg.xml.gz	mjh-tvnz-1
+Local & other	TVNZ 2	https://i.mjh.nz/nz/epg.xml.gz	mjh-tvnz-2
+Local & other	TVNZ DUKE	https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz	TVNZ.DUKE.nz
+Local & other	Uvagut TV	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Uvagut.TV.ca2
+Local & other	Wairarapa TV	https://i.mjh.nz/nz/epg.xml.gz	mjh-wairarapa-tv
+Local & other	Wild TV	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	WILD.TV.ca2
+Local & other	Women's Sports Network	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Women`s.Sports.Network.plex
+Local & other	World Billiards	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.World.Billiards.TV.plex
+Series & comedy	48 Hours	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.48.Hours.plex
+Series & comedy	All Weddings WE tv	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.All.Weddings.We.TV.plex
+Series & comedy	Always Funny Videos	https://i.mjh.nz/Roku/all.xml.gz	86c08261fc015a58866210bea63eb8f4
+Series & comedy	Anger Management Channel	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Anger.Management.plex
+Series & comedy	Antiques Roadshow UK	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Antiques.Roadshow.UK.plex
+Series & comedy	Are We There Yet?	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Are.We.There.Yet?.plex
+Series & comedy	At Home with Family Handyman	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.At.Home.with.Family.Handyman.plex
+Series & comedy	Celebrity Name Game	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Celebrity.Name.Game.plex
+Series & comedy	Cold Case Files	https://i.mjh.nz/Roku/all.xml.gz	a3b243e7a1ea5ac99bb3e5560721d1f6
+Series & comedy	Comedy Dynamics	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Comedy.Dynamics.plex
+Series & comedy	Comedy.TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Comedy.TV.HD.us2
+Series & comedy	Dark Matter TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Dark.Matter.TV.plex
+Series & comedy	Deal or No Deal	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Deal.or.No.Deal.be
+Series & comedy	Designated Survivor	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Designated.Survivor.plex
+Series & comedy	Dog the Bounty Hunter	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Dog.The.Bounty.Hunter.be
+Series & comedy	Dog the Bounty Hunter UK	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Dog.The.Bounty.Hunter.be
+Series & comedy	Dog Whisperer	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Dog.Whisperer.plex
+Series & comedy	Don't Tell The Bride	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Don`t.Tell.The.Bride.plex
+Series & comedy	Duck Dynasty	https://i.mjh.nz/Roku/all.xml.gz	34d90b2ece59551f9bd3257d7d132c25
+Series & comedy	FailArmy	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Fail.Army.be
+Series & comedy	FailArmy Poland	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Fail.Army.be
+Series & comedy	FailArmy UK	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Fail.Army.be
+Series & comedy	Fear Factor	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Fear.Factor.plex
+Series & comedy	Ghost Hunters	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Ghost.Hunters.Channel.plex
+Series & comedy	HauntTV	https://i.mjh.nz/Plex/all.xml.gz	64305451fc3be5947773c339-682dfd3947a628d2f56948cc
+Series & comedy	Hell's Kitchen	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Hell`s.Kitchen.be
+Series & comedy	Home.Made.Nation	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Home.Made.Nation.plex
+Series & comedy	Impossible Quiz Show	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Impossible.-.Quiz.Show.plex
+Series & comedy	Inside Crime	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Inside.Crime.be
+Series & comedy	Johnny Carson TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Johnny.Carson.TV.plex
+Series & comedy	Judge Faith	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Judge.Faith.plex
+Series & comedy	Judge Nosey	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Judge.Nosey.plex
+Series & comedy	Just for Laughs Gags	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Just.For.Laughs.Gags.plex
+Series & comedy	Laff	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Laff.us2
+Series & comedy	Laff More	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Laff.More.plex
+Series & comedy	Love Thy Neighbor	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Love.Thy.Neighbor.plex
+Series & comedy	McLeod's Daughters	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.McLeods.Daughters.plex
+Series & comedy	Midsomer Murders	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Midsomer.Murders.plex
+Series & comedy	Most Haunted	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-692719bf5d6063fc5b96b699
+Series & comedy	Mr Bean Live Action	https://i.mjh.nz/Plex/gb.xml.gz	64305451fc3be5947773c339-671a924b79fce6628115432c
+Series & comedy	MST3K	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.MST3K.plex
+Series & comedy	Mystery Science Theater 3000	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	US4500004SQ
+Series & comedy	Mythbusters	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.MythBusters.plex
+Series & comedy	NBC Comedy Vault	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	NBC.Comedy.Vault.us2
+Series & comedy	Nosey	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Nosey.us2
+Series & comedy	On Patrol: Live	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.On.Patrol:.Live.plex
+Series & comedy	PBS Antiques Roadshow	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.PBS.Antiques.Roadshow.plex
+Series & comedy	PBS Nature	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.PBS.Nature.plex
+Series & comedy	RiffTrax	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	USAJ3504706A
+Series & comedy	SNL Vault	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.SNL.Vault.plex
+Series & comedy	Survivor	https://i.mjh.nz/Roku/all.xml.gz	38f074c80d4c0a6208a8c50257f41d0f
+Series & comedy	The Asylum	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.The.Asylum.plex
+Series & comedy	The Bob Ross Channel	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.The.Bob.Ross.Channel.plex
+Series & comedy	The Doctors	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.The.Doctors.plex
+Series & comedy	The Walking Dead Universe	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.The.Walking.Dead.Universe.plex
+Series & comedy	This Old House	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.This.Old.House.plex
+Series & comedy	Tiny House Nation	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Tiny.House.Nation.plex
+Series & comedy	Unsolved Mysteries	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Unsolved.Mysteries.be
+Food, travel & lifestyle	9Life	https://i.mjh.nz/au/all/epg.xml.gz	mjh-life-qld
+Food, travel & lifestyle	Antiques Road Trip	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Antiques.Road.Trip.plex
+Food, travel & lifestyle	Autentic Travel	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	GB3200006AZ
+Food, travel & lifestyle	BBC Food	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.BBC.Food.plex
+Food, travel & lifestyle	BBC Home & Garden	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.BBC.Home.&.Garden.plex
+Food, travel & lifestyle	Cooking Panda	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-5f07e9fdf313eb0041bbecda
+Food, travel & lifestyle	DMAX (Italy)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IT9000113W
+Food, travel & lifestyle	Food Network (Romania)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IT90001094
+Food, travel & lifestyle	FYI	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	FYI.Channel.HD.us2
+Food, travel & lifestyle	GoTraveler	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.GoTraveler.plex
+Food, travel & lifestyle	Gusto TV	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Gusto.TV.be
+Food, travel & lifestyle	HGTV (Italy)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IT900003FU
+Food, travel & lifestyle	HGTV (New Zealand)	https://i.mjh.nz/nz/epg.xml.gz	mjh-sky-hgtv
+Food, travel & lifestyle	HGTV (Romania)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IT900003FU
+Food, travel & lifestyle	HGTV (United States)	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	IT900003FU
+Food, travel & lifestyle	Hungry	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	USAJ2200009C2
+Food, travel & lifestyle	INFAST	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	INBA4900004W9
+Food, travel & lifestyle	INTRAVEL	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	GB400003BM
+Food, travel & lifestyle	Journy	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Journy.plex
+Food, travel & lifestyle	Localish	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	USBC4400005HY
+Food, travel & lifestyle	Love Nature	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Love.Nature.ca2
+Food, travel & lifestyle	Love Nature 4K	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Love.Nature.ca2
+Food, travel & lifestyle	Love Nature HD	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	Love.Nature.ca2
+Food, travel & lifestyle	Monster Jam	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Monster.Jam.plex
+Food, travel & lifestyle	NDTV Good Times	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	INBC2800007ZP
+Food, travel & lifestyle	Outside TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Outside.plex
+Food, travel & lifestyle	PBS Travel	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.PBS.Travel.plex
+Food, travel & lifestyle	PursuitUP	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.PursuitUP.plex
+Food, travel & lifestyle	Recipe.TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Recipe.TV.HD.us2
+Food, travel & lifestyle	Red Bull TV	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Red.Bull.TV.in
+Food, travel & lifestyle	Red Bull TV SD	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Red.Bull.TV.in
+Food, travel & lifestyle	Red Bull TV UK	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Red.Bull.TV.in
+Food, travel & lifestyle	Red Bull TV US	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Red.Bull.TV.in
+Food, travel & lifestyle	Revry	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Revry.plex
+Food, travel & lifestyle	So... Real UK	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.So....Real.plex
+Food, travel & lifestyle	Tastemade	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Tastemade.us2
+Food, travel & lifestyle	Tastemade UK	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Tastemade.us2
+Food, travel & lifestyle	Tastemade Travel	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Tastemade.Travel.us2
+Food, travel & lifestyle	The Design Network	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.The.Design.Network.plex
+Food, travel & lifestyle	The Jamie Oliver Channel	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.The.Jamie.Oliver.Channel.plex
+Food, travel & lifestyle	Travelxp 4K HDR	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	Travelxp.HD.in
+Food, travel & lifestyle	Waypoint TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Waypoint.TV.plex
+Food, travel & lifestyle	ZenLIFE by Stingray	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.ZenLIFE.by.Stingray.plex
+Shopping	HSN2	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	HSN2.us2
+Shopping	HSN	https://i.mjh.nz/Roku/all.xml.gz	0057bb20ce6c5717a5a025f2a73b682a
+Shopping	HSN West	https://i.mjh.nz/Roku/all.xml.gz	0057bb20ce6c5717a5a025f2a73b682a
+Shopping	QVC2	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	QVC2.us2
+Shopping	QVC3	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	QVC3.us2
+Shopping	QVC (United Kingdom)	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	QVC.HD.uk
+Shopping	QVC (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	QVC.HD.us2
+Shopping	QVC Style (United Kingdom)	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	QVC.Style.HD.uk
+Shopping	Shop LC	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Shop.LC.us2
+Shopping	TSC	https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz	TSC.ca2
+Motoring	Cars.TV	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Cars.TV.HD.us2
+Motoring	Fun Roads	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Fun.Roads.us2
+Motoring	InTrouble	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	INBA49000067X
+Motoring	Motorvision	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ATBD2600011EO
+Motoring	NHRA TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.NHRA.TV.plex
+Motoring	PowerNation TV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Powernation.plex
+Motoring	Sky Racing 1	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	SkyRacing1.au
+Motoring	Sky Racing 2	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	SkyRacing2.au
+Motoring	SPEEDVISION	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.SPEEDVISION.plex
+Motoring	Top Gear	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Top.Gear.plex
+Motoring	wedotv Cars	https://i.mjh.nz/Plex/all.xml.gz	697140a85d851f5e69414688-6ad29dac5374a1e72d134647
+Weather	AccuWeather NOW	https://i.mjh.nz/Roku/all.xml.gz	f95c40a17cfe5b9fb1970192e378fb0c
+Weather	Fox Weather	https://epgshare01.online/epgshare01/epg_ripper_AUDACY1.xml.gz	Fox.Weather.us
+Weather	Fox Weather KTVU	https://epgshare01.online/epgshare01/epg_ripper_AUDACY1.xml.gz	Fox.Weather.us
+Weather	Fox Weather WFLD	https://epgshare01.online/epgshare01/epg_ripper_AUDACY1.xml.gz	Fox.Weather.us
+Weather	Fox Weather WOFL	https://epgshare01.online/epgshare01/epg_ripper_AUDACY1.xml.gz	Fox.Weather.us
+Weather	News24 Weather	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	News24Weather.au
+Weather	The Weather Channel	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	The.Weather.Channel.HD.us2
+Weather	WeatherNation	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Weather.Nation.TV.HD.us2
+Weather	WeatherSpy (Australia)	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.WeatherSpy.plex
+Weather	WeatherSpy (United States)	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.WeatherSpy.plex
+📺 Freeview	BBC One	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	BBC.One.Lon.HD.uk
+📺 Freeview	Euronews	https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz	Euronews.uk
+📺 Freeview	Newsmax	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Newsmax.TV.HD.us2
+Movies	Film Detective	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	The.Film.Detective.us2
+Movies	Cinemax Asia	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	CINEMAX.(HD).sg
+News	i24 News	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	i24.News.English.us2
+News	ABC News Live 1	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ABC.News.Live.us2
+News	Africanews English	https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz	Africanews.ng
+News	i24NEWS English World	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	i24.News.English.us2
+News	News12 Conneticut	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	News.12.Connecticut.us2
+News	News18 Assam North-East	https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz	News.18.Assam.in
+News	The Young Turks	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	TYT.The.Young.Turks.us2
+Documentary & science	Reelz	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	ReelzChannel.HD.us2
+Sports	Premier Sports	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	Premier.Sports.sg
+Sports	Sky Sports F1	https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz	Sky.Sports.F1.HD.ie
+Sports	Swerve Sports	https://i.mjh.nz/Roku/all.xml.gz	8886bc5cea175ba011a228c63b22e0d5
+New Zealand	Channel News Asia (CNA)	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	ChannelNewsAsia.au
+Australia free-to-air	Dance Moms 24/7	https://i.mjh.nz/Plex/all.xml.gz	647f8d22a2fc3fadb4721685-672917e07f55143b23b66c4b
+Australia free-to-air	Sky Racing - Thoroughbred Central	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	SkyThoroughbredCentral.au
+Australia free-to-air	Channel News Asia (CNA)	https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz	ChannelNewsAsia.au
+Entertainment	Crime + Investigation Asia	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	Crime.+.Investigation™.(HD).sg
+Faith	Catholic Faith Network	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	CFN.CATHOLIC.FAITH.NETWORK.us2
+Cartoons & kids	Aniplus Asia	https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz	ANIPLUS.HD.sg
+Cartoons & kids	Ketchup TV	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	GB3400003A9
+Local & other	Fairground AI Creator TV	https://i.mjh.nz/Roku/all.xml.gz	b484db42f3d31b6dc2f604d453c694a0
+Local & other	wedotv Amor	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	ES:.wedotv.Amor.be
+Local & other	Wired2FishTV	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.Wired2Fish.plex
+Series & comedy	All Reality by WE tv	https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz	plex.tv.All.Reality.We.TV.plex
+Series & comedy	BBC Drama US	https://i.mjh.nz/Roku/all.xml.gz	c7254defc71c54e170206329d0d55c43
+Series & comedy	Homes Under Hammer	https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz	UK:.Homes.Under.the.Hammer.be
+Food, travel & lifestyle	bon appetit	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Bon.Appétit.TV.us2
+Motoring	FloRacing	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	FloRacing.24/7.us2
+Motoring	Motorvision+	https://i.mjh.nz/SamsungTVPlus/all.xml.gz	ATBD2600011EO
+Movies	Sony Movies (United States)	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Sony.Movie.Channel.HD.us2
+Movies	TCM	https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz	Turner.Classic.Movies.HD.us2
+Roku	Movie Hub	https://i.mjh.nz/Roku/all.xml.gz	d32267711c6a5cf36520716c96b5b3fa
+Roku	Movie Hub Action	https://i.mjh.nz/Roku/all.xml.gz	c5cbd4129753f5732d7160596440404f
+Roku	Universal Westerns	https://i.mjh.nz/Roku/all.xml.gz	8346cc0f3d415e39875fca80b67fd951
+Roku	FilmRise Western	https://i.mjh.nz/Roku/all.xml.gz	c5a72a598a355db4b1781ca075280773
+Roku	Xumo Her Movies	https://i.mjh.nz/Roku/all.xml.gz	b953c51bbdf5866b3816740c3da7c124
+Roku	Lionsgate Holiday Collection	https://i.mjh.nz/Roku/all.xml.gz	7172d686bbbc0f65bca3ecb0b8661e28
+Australia	10 Peach	https://epg.pw/xmltv/epg_AU.xml.gz	3433
+Australia	10 Bold	https://epg.pw/xmltv/epg_AU.xml.gz	3556
+Australia	10 Shake	https://epg.pw/xmltv/epg_AU.xml.gz	3401
+Australia	ABC Me	https://epg.pw/xmltv/epg_AU.xml.gz	3269
+Australia	SBS Viceland	https://epg.pw/xmltv/epg_AU.xml.gz	442911
+Movies	Thrill	https://epg.pw/xmltv/epg_HK.xml.gz	368339
+News	Berita RTM	https://epg.pw/xmltv/epg_MY.xml.gz	370132
+Business	ET Now Swadesh	https://epg.pw/xmltv/epg_IN.xml.gz	577264
+Sports	DD Sports HD	https://epg.pw/xmltv/epg_IN.xml.gz	577319
+Entertainment	Channel U	https://epg.pw/xmltv/epg_SG.xml.gz	492864
+Entertainment	KIX	https://epg.pw/xmltv/epg_HK.xml.gz	368350
+Faith	MTA1 World	https://epg.pw/xmltv/epg_GB.xml.gz	12112
+Faith	Panjab TV	https://epg.pw/xmltv/epg_GB.xml.gz	418100
+Cartoons & kids	Nick Jr Club	https://epg.pw/xmltv/epg_AU.xml.gz	538923
+Cartoons & kids	NickToons 90s	https://epg.pw/xmltv/epg_AU.xml.gz	538925
+Local & other	Moji	https://epg.pw/xmltv/epg_ID.xml.gz	572969
+Local & other	Okey	https://epg.pw/xmltv/epg_MY.xml.gz	4160
+Local & other	Sansad TV 1 HD	https://epg.pw/xmltv/epg_IN.xml.gz	577232
+Local & other	Sansad TV 2	https://epg.pw/xmltv/epg_IN.xml.gz	577124
+Local & other	Sansad TV 2 HD	https://epg.pw/xmltv/epg_IN.xml.gz	577124
+Local & other	TV1 (Malaysia)	https://epg.pw/xmltv/epg_MY.xml.gz	3683
+Local & other	TV2 (Malaysia)	https://epg.pw/xmltv/epg_MY.xml.gz	3711

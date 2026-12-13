@@ -1,0 +1,8 @@
+# Guides found by hand. The daily job adds one to guide-map.tsv once the guide has programmes for it. group<TAB>channel<TAB>guide file<TAB>channel id in it
+Local & other	ABC TV ACT	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-act
+Local & other	ABC TV NT	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-nt
+Local & other	ABC TV QLD	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-qld
+Local & other	ABC TV SA	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-sa
+Local & other	ABC TV TAS	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-tas
+Local & other	ABC TV VIC	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-vic
+Local & other	ABC TV WA	https://i.mjh.nz/au/all/epg.xml.gz	mjh-abc-wa

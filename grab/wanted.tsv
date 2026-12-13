@@ -1,0 +1,375 @@
+# Channels whose guide is downloaded with the iptv-org/epg grabber. tvg-id<TAB>site<TAB>site_id<TAB>name
+C31Melbourne.au	i.mjh.nz	au/Melbourne/epg#mjh-c31	C31 Melbourne
+TVSN.au	i.mjh.nz	Foxtel/epg#TVS	TVSN
+mjh-ausbiz-fast	i.mjh.nz	Flash/epg#ausbiz	ausbiz
+AusbizTV.au	i.mjh.nz	Flash/epg#ausbiz	Ausbiz
+BloombergTV.us@Asia	content.astro.com.my	422	Bloomberg TV Asia
+BloombergTV.us@AsiaLiveEvent	tvguide.com	9233015798	Bloomberg TV Asia Live Event
+BloombergTV.us@Australia	i.mjh.nz	Foxtel/epg#BLM	Bloomberg TV Australia
+BloombergTV.us@EMEALiveEvent	tvguide.com	9233015798	Bloomberg TV EMEA Live Event
+BloombergTV.us@LiveEvent	tvguide.com	9233015798	Bloomberg TV Live Event
+BloombergTV.us@PoliticsLiveEvent	tvguide.com	9233015798	Bloomberg TV Politics Live Event
+BusinessRockstars.us@SD	distro.tv	42160	Business Rockstars
+CNBCEurope.uk	sky.com	IT#245	CNBC Europe
+CNBCIndonesia.id	cubmu.com	213	CNBC Indonesia
+DeFianceMedia.pr@SD	distro.tv	95621	DeFiance Media
+SchwabNetwork.us@SD	distro.tv	36454	Schwab Network
+CPACEnglish.ca	tvpassport.com	cpac-ottawa/127	CPAC (EN)
+CPACFrench.ca	tvhebdo.com	cpac/CPAC	CPAC (FR)
+AnimaxAsia.sg@India	clickthecity.com	168	Animax Asia India
+CartoonNetwork.us@East	tvguide.com	9200004848	Cartoon Network (United States)
+CartoonNetwork.us@HDEast	tvguide.com	9200004848	Cartoon Network (United States) HD East
+CartoonNetworkAsia.sg@HD	content.astro.com.my	371	Cartoon Network Asia HD
+DisneyChannel.fr@SD	chaines-tv.orange.fr	58	Disney Channel (France)
+DisneyJunior.ro@SD	programetv.ro	disney-junior	Disney Junior (Romania)
+DreamWorksChannelAsia.us@SD	maxstream.tv	0_h4cdmhi1	DreamWorks Channel Asia
+KidoodleTV.ca@SD	i.mjh.nz	SamsungTVPlus/us#USAK3508716A	Kidoodle.TV
+KidZoneMax.ee@SD	cgates.lt	kidzone-tv	KidZone Max SD
+MBC3USA.us@SD	shahid.mbc.net	816771	MBC 3 USA
+MinikaGo.tr@SD	digiturk.com.tr	291	Minika Go
+Nickelodeon.nl@HD	tvgids.nl	nickelodeon	Nickelodeon (Netherlands) HD
+TVSHiTops.us@SD	watchyour.tv	816	TVS Hi Tops
+TVSPinballNetwork.us@SD	watchyour.tv	837	TVS Pinball Network
+AMP2.us@SD	tvpassport.com	amp2/13283	AMP 2
+Backstage.us@SD	plex.tv	608aec5fa09205002da4f28f	Backstage
+ChannelS.uk@SD	sky.com	GB#3815	Channel S (United Kingdom)
+DaVinciAsia.de@Vietnam	maxstream.tv	0_enfa8a2h	Da Vinci Asia Vietnam
+DDMizoram.in@SD	dishtv.in	142794	DD Mizoram
+DLTV1.th@SD	gigatv.3bbtv.co.th	701	DLTV 1
+DLTV10.th@SD	gigatv.3bbtv.co.th	710	DLTV 10
+DLTV11.th@SD	gigatv.3bbtv.co.th	711	DLTV 11
+DLTV12.th@SD	gigatv.3bbtv.co.th	712	DLTV 12
+DLTV13.th@SD	gigatv.3bbtv.co.th	713	DLTV 13
+DLTV14.th@SD	gigatv.3bbtv.co.th	714	DLTV 14
+DLTV15.th@SD	gigatv.3bbtv.co.th	715	DLTV 15
+DLTV2.th@SD	gigatv.3bbtv.co.th	702	DLTV 2
+DLTV3.th@SD	gigatv.3bbtv.co.th	703	DLTV 3
+DLTV4.th@SD	gigatv.3bbtv.co.th	704	DLTV 4
+DLTV5.th@SD	gigatv.3bbtv.co.th	705	DLTV 5
+DLTV6.th@SD	gigatv.3bbtv.co.th	706	DLTV 6
+DLTV7.th@SD	gigatv.3bbtv.co.th	707	DLTV 7
+DLTV8.th@SD	gigatv.3bbtv.co.th	708	DLTV 8
+DLTV9.th@SD	gigatv.3bbtv.co.th	709	DLTV 9
+EBSEnglish.kr@SD	skylife.co.kr	4012#777	EBS English
+GZT.tr@SD	turksatkablo.com.tr	1902	GZT
+HistoryAsia.us@SD	content.astro.com.my	144	History Asia
+JewishLifeTelevision.us@SD	distro.tv	103370	Jewish Life Television
+KTV2.kw@SD	sat.tv	1#38#دولة الكويت - الثانية	KTV 2
+NationalGeographic.ro@SD	programetv.ro	national-geographic	National Geographic (Romania)
+PBS.us@East	tvguide.com	9233004141	PBS
+PBS.us@KETS	tvguide.com	9233004141	PBS KETS
+PBS.us@KHET	tvguide.com	9233004141	PBS KHET
+PBS.us@KMOSTV	tvguide.com	9233004141	PBS KMOS-TV
+PBS.us@KQED	tvguide.com	9233004141	PBS KQED
+PBS.us@KUONTV	tvguide.com	9233004141	PBS KUON-TV
+PBS.us@KVIE	tvguide.com	9233004141	PBS KVIE
+PBS.us@WEDQ	tvguide.com	9233004141	PBS WEDQ
+PBS.us@WJXT	tvguide.com	9233004141	PBS WJXT
+PBS.us@WNJT	tvguide.com	9233004141	PBS WNJT
+SaudiThaqafiyaTV.sa@SD	osn.com	9047	Saudi Thaqafiya TV
+TotalCrime.ca@CA	plex.tv	646c0cdcfb58444e4e1e262b	Total Crime
+TRTBelgesel.tr@SD	digiturk.com.tr	487	TRT Belgesel
+WorldChannel.us@WGTV	tvpassport.com	pbs-world/10214	World Channel WGTV
+AXNWhite.us@SD	m.tv.sms.cz	AXN+White	AXN White (United States)
+BBCFirst.uk@Romania	content.astro.com.my	458	BBC First Romania
+Channel200.nz@SD	nzxmltv.com	xmltv/guide#200	Channel 200
+ChileChannel.cl@SD	programacion-tv.elpais.com	416	Chile Channel
+EntertainmentTonight.us@SD	plex.tv	6578bb741a12778a8550d158	Entertainment Tonight
+ESTV.us@SD	tvpassport.com	estv/14987	ES.TV
+FX.us@East	tvguide.com	9200006932	FX (United States)
+Gametoon.nl@SD	epg.iptvx.one	gametoon	Gametoon
+Iris.it@SD	sky.com	IT#9012	Iris
+Iris.it@HD	sky.com	IT#5436	Iris HD
+meWATCHLIVE1.sg@SD	mewatch.sg	97073	meWATCH LIVE 1
+MTV.nl@SD	webtv.delta.nl	35	MTV (Netherlands)
+NBCLX.us@SD	i.mjh.nz	SamsungTVPlus/us#USBB40000028E	NBCLX
+StarVijay.in@UK	airtelxstream.in	LIVETV_LIVETVCHANNEL_STAR_VIJAY	Star Vijay UK
+UndercoverBossGlobal.us@UK	plex.tv	69154308e449c6fdde65a661	Undercover Boss Global
+3ABNEnglish.us@SD	tvpassport.com	three-angels-broadcasting-network/19066	3ABN English
+AngelTV.in@Africa	sat.tv	1#33#Angel TV Arabia	Angel TV Africa
+AngelTV.in@Arabia	sat.tv	1#33#Angel TV Arabia	Angel TV Arabia
+AngelTV.in@Australia	sat.tv	1#33#Angel TV Arabia	Angel TV Australia
+AngelTV.in@Europe	sat.tv	1#33#Angel TV Arabia	Angel TV Europe
+AngelTV.in@FarEast	sat.tv	1#33#Angel TV Arabia	Angel TV FarEast
+AngelTV.in@IndoChina	sat.tv	1#33#Angel TV Arabia	Angel TV Indo-China
+AngelTV.in@Indonesia	sat.tv	1#33#Angel TV Arabia	Angel TV Indonesia
+DaystarTV.us@WSLFLD	tvpassport.com	daystar--network/6828	Daystar TV WSLF-LD
+DunamisTV.ng@SD	sky.com	GB#1191	Dunamis TV
+EWTN.us@English	tvpassport.com	ewtn-usa/620	EWTN (United States)
+EWTN.us@AfricaAsia	dstv.com	nga#348	EWTN (United States) Africa-Asia
+EWTN.us@AsiaPacific	visionplus.id	00000000000000000154	EWTN (United States) Asia-Pacific
+EWTN.us@Canada	tvhebdo.com	ewtn/EWTN	EWTN (United States) Canada
+EWTN.us@Europe	sky.com	IT#5261	EWTN (United States) Europe
+GoodLife45.us@SD	i.mjh.nz	PBS/all#WUCF	GoodLife 45
+HopeChannelNorthAmerica.us@SD	tvpassport.com	hope-channel/6827	Hope Channel North America
+IqraaAfricaEurope.sa@SD	chaines-tv.orange.fr	90516	Iqraa Africa & Europe
+MadaniChannelEnglish.pk@SD	sky.com	GB#4460	Madani Channel English
+NoorTV.uk@SD	sky.com	GB#3715	Noor TV (United Kingdom)
+SBNTVInternational.us@SD	sky.com	IT#5431	SBN TV International
+AsianFoodNetwork.sg@Vietnam	content.astro.com.my	91	Asian Food Network Vietnam
+DroneTV.us@SD	watch.whaletvplus.com	925710235225102102	DroneTV
+FashionTVEurope.fr@SD	tvireland.ie	682/fashion-tv	FashionTV Europe
+FunBoxUHD.nl@SD	musor.tv	FUNBOX_UHD	FunBox UHD SD
+HGTVAsia.us@SD	content.astro.com.my	198	HGTV Asia
+HorseCountryTV.uk@SD	tv.nu	horse-country-tv	Horse & Country TV
+MyZenTV.fr@SD	chaines-tv.orange.fr	829	MyZen TV
+OutdoorChannel.us@Vietnam	tvguide.com	9233003538	Outdoor Channel Vietnam
+RedBullTV.at@AU	watch.whaletvplus.com	979187723418476851	Red Bull TV AU
+SpaceLivepoweredbysen.uk@SD	xumo.tv	300#99951545	Space Live powered by sen
+SuperyachtTV.mc@SD	cubmu.com	251	Superyacht TV
+YachtingTV.cz@SD	m.tv.sms.cz	Yachting+TV	Yachting TV
+3HD.th@SD	gigatv.3bbtv.co.th	33	3HD
+ABC.us@KAAL	tvguide.com	9233011874	ABC KAAL
+ABC.us@KATC	tvguide.com	9233011874	ABC KATC
+ABC.us@KEROTV	tvguide.com	9233011874	ABC KERO-TV
+ABC.us@KGTV	tvguide.com	9233011874	ABC KGTV
+ABC.us@KGUNTV	tvguide.com	9233011874	ABC KGUN-TV
+ABC.us@KITV	tvguide.com	9233011874	ABC KITV
+ABC.us@KIVITV	tvguide.com	9233011874	ABC KIVI-TV
+ABC.us@KMGHTV	tvguide.com	9233011874	ABC KMGH-TV
+ABC.us@KRGVTV	tvguide.com	9233011874	ABC KRGV-TV
+ABC.us@KSTPTV	tvguide.com	9233011874	ABC KSTP-TV
+ABC.us@KTRKTV	tvguide.com	9233011874	ABC KTRK-TV
+ABC.us@KXXV	tvguide.com	9233011874	ABC KXXV
+ABC.us@WBAYTV	tvguide.com	9233011874	ABC WBAY-TV
+ABC.us@WBRZTV	tvguide.com	9233011874	ABC WBRZ-TV
+ABC.us@WCPOTV	tvguide.com	9233011874	ABC WCPO-TV
+ABC.us@WDIODT	tvguide.com	9233011874	ABC WDIO-DT
+ABC.us@WEWSTV	tvguide.com	9233011874	ABC WEWS-TV
+ABC.us@WFTV	tvguide.com	9233011874	ABC WFTV
+ABC.us@WMARTV	tvguide.com	9233011874	ABC WMAR-TV
+ABC.us@WSBTV	tvguide.com	9233011874	ABC WSB-TV
+ABC.us@WSOCTV	tvguide.com	9233011874	ABC WSOC-TV
+ABC.us@WTVQDT	tvguide.com	9233011874	ABC WTVQ-DT
+ABC.us@WTXLTV	tvguide.com	9233011874	ABC WTXL-TV
+ABC.us@WWAY	tvguide.com	9233011874	ABC WWAY
+ABC.us@WWSB	tvguide.com	9233011874	ABC WWSB
+AfaqTV.iq@SD	sat.tv	1#33#Afaq TV	Afaq TV
+BahrainInternational.bh@SD	sat.tv	1#33#Bahrain International	Bahrain International
+BBCRedButton1.uk@SD	freeview.co.uk	64257#7168	BBC Red Button 1
+CBS.us@KBZK	tvguide.com	9200018514	CBS KBZK
+CBS.us@KIROTV	tvguide.com	9200018514	CBS KIRO-TV
+CBS.us@KMOV	tvguide.com	9200018514	CBS KMOV
+CBS.us@KMTVTV	tvguide.com	9200018514	CBS KMTV-TV
+CBS.us@KOLDTV	tvguide.com	9200018514	CBS KOLD-TV
+CBS.us@KPAXTV	tvguide.com	9200018514	CBS KPAX-TV
+CBS.us@KRTV	tvguide.com	9200018514	CBS KRTV
+CBS.us@KTVQ	tvguide.com	9200018514	CBS KTVQ
+CBS.us@KWTVDT	tvguide.com	9200018514	CBS KWTV-DT
+CBS.us@KZTV	tvguide.com	9200018514	CBS KZTV
+CBS.us@WANF	tvguide.com	9200018514	CBS WANF
+CBS.us@WCBITV	tvguide.com	9200018514	CBS WCBI-TV
+CBS.us@WDBJ	tvguide.com	9200018514	CBS WDBJ
+CBS.us@WDEFTV	tvguide.com	9200018514	CBS WDEF-TV
+CBS.us@WFSB	tvguide.com	9200018514	CBS WFSB
+CBS.us@WHIOTV	tvguide.com	9200018514	CBS WHIO-TV
+CBS.us@WJAXTV	tvguide.com	9200018514	CBS WJAX-TV
+CBS.us@WKYTTV	tvguide.com	9200018514	CBS WKYT-TV
+CBS.us@WTKR	tvguide.com	9200018514	CBS WTKR
+CBS.us@WTVRTV	tvguide.com	9200018514	CBS WTVR-TV
+CBS.us@WVLTTV	tvguide.com	9200018514	CBS WVLT-TV
+CCTV4America.cn@SD	distro.tv	95226	CCTV-4 America
+CCTV4Europe.cn@SD	chaines-tv.orange.fr	90551	CCTV-4 Europe
+Channel4.uk@UK	tvireland.ie	53/channel-4	Channel 4 (United Kingdom)
+Channel44.au@SD	i.mjh.nz	au/Adelaide/epg#mjh-c44	Channel 44
+Channel5.sg@SD	mewatch.sg	97098	Channel 5 (Singapore)
+Channel9.au@Sydney	i.mjh.nz	au/Sydney/epg#mjh-channel-9-nsw	Channel 9 (Australia)
+Channel9.au@Adelaide	i.mjh.nz	au/Adelaide/epg#mjh-channel-9-sa	Channel 9 (Australia) Adelaide
+Channel9.au@Brisbane	i.mjh.nz	au/Brisbane/epg#mjh-channel-9-qld	Channel 9 (Australia) Brisbane
+Channel9.au@Perth	i.mjh.nz	au/Perth/epg#mjh-channel-9-wa	Channel 9 (Australia) Perth
+DDAssam.in@SD	airtelxstream.in	LIVETV_LIVETVCHANNEL_DD_NORTH_EAST	DD Assam
+DDMeghalaya.in@SD	airtelxstream.in	LIVETV_LIVETVCHANNEL_DD_SHILLONG	DD Meghalaya
+DDNagaland.in@SD	dishtv.in	142795	DD Nagaland
+DTV8.gy@SD	dtv8.net	#	DTV-8
+DungeonTV.us@SD	distro.tv	42162	Dungeon TV
+FastTV.us@SD	pluto.tv	6400f731d200410008f9b339	Fast TV
+Fox.us@KBSI	tvguide.com	9233002271	Fox (United States) KBSI
+Fox.us@KCPQ	tvguide.com	9233002271	Fox (United States) KCPQ
+Fox.us@KDFW	tvguide.com	9233002271	Fox (United States) KDFW
+Fox.us@KMSPTV	tvguide.com	9233002271	Fox (United States) KMSP-TV
+Fox.us@KRIV	tvguide.com	9233002271	Fox (United States) KRIV
+Fox.us@KSAZTV	tvguide.com	9233002271	Fox (United States) KSAZ-TV
+Fox.us@KSTU	tvguide.com	9233002271	Fox (United States) KSTU
+Fox.us@KTBC	tvguide.com	9233002271	Fox (United States) KTBC
+Fox.us@KTTV	tvguide.com	9233002271	Fox (United States) KTTV
+Fox.us@KVVUTV	tvguide.com	9233002271	Fox (United States) KVVU-TV
+Fox.us@WAGATV	tvguide.com	9233002271	Fox (United States) WAGA-TV
+Fox.us@WALATV	tvguide.com	9233002271	Fox (United States) WALA-TV
+Fox.us@WBRC	tvguide.com	9233002271	Fox (United States) WBRC
+Fox.us@WDRB	tvguide.com	9233002271	Fox (United States) WDRB
+Fox.us@WFTXTV	tvguide.com	9233002271	Fox (United States) WFTX-TV
+Fox.us@WFXT	tvguide.com	9233002271	Fox (United States) WFXT
+Fox.us@WHBQTV	tvguide.com	9233002271	Fox (United States) WHBQ-TV
+Fox.us@WHNS	tvguide.com	9233002271	Fox (United States) WHNS
+Fox.us@WITI	tvguide.com	9233002271	Fox (United States) WITI
+Fox.us@WJBK	tvguide.com	9233002271	Fox (United States) WJBK
+Fox.us@WNYW	tvguide.com	9233002271	Fox (United States) WNYW
+Fox.us@WTTG	tvguide.com	9233002271	Fox (United States) WTTG
+Fox.us@WTVT	tvguide.com	9233002271	Fox (United States) WTVT
+Fox.us@WTXFTV	tvguide.com	9233002271	Fox (United States) WTXF-TV
+Fox.us@WVUEDT	tvguide.com	9233002271	Fox (United States) WVUE-DT
+Fox.us@WXIXTV	tvguide.com	9233002271	Fox (United States) WXIX-TV
+Fox.us@WXMI	tvguide.com	9233002271	Fox (United States) WXMI
+Fox.us@WXXVTV	tvguide.com	9233002271	Fox (United States) WXXV-TV
+FX.tr@HD	turksatkablo.com.tr	3602	FX (Turkiye)
+HBOSignatureLatinAmerica.us@SD	cableplus.com.uy	500	HBO Signature Latin America
+JibekJoly.kz@SD	galamtv.kz	559d41b978d7270195008a67	Jibek Joly
+KNXVTV611.us@HD	tvpassport.com	abc-knxv-phoenix-az/1178	KNXV-TV 61.1
+LatestTV.uk@SD	freeview.co.uk	64275#32839	Latest TV
+LegislativeAssemblyofOntario.ca@SD	tvpassport.com	ontario-legislature/417	Legislative Assembly of Ontario
+Mangystay.kz@SD	epg.iptvx.one	mangystay	Mangystay
+MBC1USA.us@SD	shahid.mbc.net	816764	MBC 1 USA
+MNT.us@KCTV	tvguide.com	9233001847	MNT KCTV
+MNT.us@KPTV	tvguide.com	9233001847	MNT KPTV
+MNT.us@WFLD	tvguide.com	9233001847	MNT WFLD
+MNT.us@WOIO	tvguide.com	9233001847	MNT WOIO
+NBC.us@KJRHTV	tvguide.com	9233009876	NBC KJRH-TV
+NBC.us@KNTV	tvguide.com	9233009876	NBC KNTV
+NBC.us@KOAATV	tvguide.com	9233009876	NBC KOAA-TV
+NBC.us@KRISTV	tvguide.com	9233009876	NBC KRIS-TV
+NBC.us@KSBY	tvguide.com	9233009876	NBC KSBY
+NBC.us@KSHBTV	tvguide.com	9233009876	NBC KSHB-TV
+NBC.us@KTVHDT	tvguide.com	9233009876	NBC KTVH-DT
+NBC.us@KXASTV	tvguide.com	9233009876	NBC KXAS-TV
+NBC.us@WBTSCD	tvguide.com	9233009876	NBC WBTS-CD
+NBC.us@WGBATV	tvguide.com	9233009876	NBC WGBA-TV
+NBC.us@WHECTV	tvguide.com	9233009876	NBC WHEC-TV
+NBC.us@WJAR	tvguide.com	9233009876	NBC WJAR
+NBC.us@WKYC	tvguide.com	9233009876	NBC WKYC
+NBC.us@WMAQTV	tvguide.com	9233009876	NBC WMAQ-TV
+NBC.us@WMCTV	tvguide.com	9233009876	NBC WMC-TV
+NBC.us@WMGTTV	tvguide.com	9233009876	NBC WMGT-TV
+NBC.us@WNYT	tvguide.com	9233009876	NBC WNYT
+NBC.us@WPTVTV	tvguide.com	9233009876	NBC WPTV-TV
+NBC.us@WPXI	tvguide.com	9233009876	NBC WPXI
+NBC.us@WSMVTV	tvguide.com	9233009876	NBC WSMV-TV
+NBC.us@WTMJTV	tvguide.com	9233009876	NBC WTMJ-TV
+NBC.us@WTVJ	tvguide.com	9233009876	NBC WTVJ
+NBC.us@WVIT	tvguide.com	9233009876	NBC WVIT
+One31.th@SD	gigatv.3bbtv.co.th	31	One 31
+OTV.lb@SD	tv.sfr.fr	1285	OTV (Lebanon)
+ParliamentTV.nz@SD	i.mjh.nz	SkyGo/epg#sky.86	Parliament TV (New Zealand)
+RaiItalia.it@EuropeAfrica	chaines-tv.orange.fr	791	Rai Italia
+RTHKTV32.hk@SD	rthk.hk	32	RTHK TV 32
+RTHKTV33.hk@SD	rthk.hk	33	RTHK TV 33
+RTHKTV34.hk@SD	rthk.hk	34	RTHK TV 34
+RTRPlaneta.ru@US	m.tv.sms.cz	RTR	RTR-Planeta US
+RVTV.us@HD	distro.tv	144407	RVTV
+SparkTV.uk@SD	i.mjh.nz	Roku/all#eb1dbd690001553eacdf32d7b155b933	Spark TV (United Kingdom)
+SRFinfo.ch@SD	teleboy.ch	5	SRF info
+TBNArmenia.us@SD	epg.iptvx.one	tbn-armenia	TBN Armenia
+TBNPolska.pl@SD	programtv.onet.pl	tbn-polska-598	TBN Polska
+TED.us@SD	plex.tv	62ab5aabbb869dd0df6a3487	TED
+TELE5.de@SD	sky.com	DE#51	TELE 5
+TFX.fr@SD	canalplus.com	#570	TFX
+TheCW.us@WWBT	tvguide.com	9233011398	The CW WWBT
+TheGrioTV.us@FAST	plex.tv	5fe27da18cdd46002d85efed	TheGrio TV FAST
+TLN.ca@KQSL	tvhebdo.com	lat/TLAT	TLN KQSL
+TNN16.th@SD	gigatv.3bbtv.co.th	16	TNN16
+TOPBarca.pl@SD	i.mjh.nz	Roku/all#b3eb95a883bfcd7b458d9ec965cedb35	TOP Barca
+TVEInternacionalEurope.es@SD	teleboy.ch	153	TVE Internacional Europe
+TVEInternacionalEurope.es@HD	teleboy.ch	153	TVE Internacional Europe HD
+TVRIWorld.id@SD	sky.com	DE#7001	TVRI World
+TVSSelectNetwork.us@SD	watchyour.tv	827	TVS Select Network
+TwojaTV.pl@SD	programtv.onet.pl	twoja-tv-514	Twoja.TV
+VaticanMedia.va@SD	sky.com	IT#818	Vatican Media
+VTV1.vn@HD	xem.kplus.vn	WBSb0vxfNmLVmW814CFu_4CAeEukAj5QxKHd9JwV	VTV1 HD
+WBTV641.us@HD	tvpassport.com	cbs-wbtv-charlotte-nc/1725	WBTV 64.1
+WineWatchesWhiskey.us@HD	distro.tv	144408	Wine Watches & Whiskey
+ZeeTVAsiaPacific.sg@SD	nowplayer.now.com	782	Zee TV Asia Pacific
+Choppertown.us@SD	plex.tv	5ef11487d33ab9004048a1d3	Choppertown
+Cinevault80s.us@SD	i.mjh.nz	SamsungTVPlus/us#USAJ30000148W	Cinevault 80s
+DUST.us@SD	i.mjh.nz	SamsungTVPlus/us#USBC100000630	DUST
+FilmRiseForensicFiles.us@SD	i.mjh.nz	Roku/all#62945e18ab825bfd8b4995d9bd14917b	FilmRise Forensic Files
+MBCBollywood.ae@SD	elcinema.com	1259	MBC Bollywood
+MoviesAction.sa@SD	shahid.mbc.net	986064	Movies Action
+MoviesThriller.sa@SD	shahid.mbc.net	986069	Movies Thriller
+MyCinemaEurope.ch@SD	dens.tv	92	My Cinema Europe
+MyTimeMovieNetwork.uk@SD	plex.tv	6448b4e8af92c31f4a190c25	MyTime Movie Network (United Kingdom)
+TCM.us@West	tcm.com	tcm-west	TCM West
+TVSCipherNetwork.us@SD	watchyour.tv	843	TVS Cipher Network
+TVSClassicMovies.us@SD	watchyour.tv	820	TVS Classic Movies
+TVSDriveInMovie.us@SD	watchyour.tv	819	TVS Drive In Movie
+TVSFilmNoirNetwork.us@SD	watchyour.tv	842	TVS Film Noir Network
+TVSHollywoodHistory.us@SD	watchyour.tv	823	TVS Hollywood History
+TVSMainstreet.us@SD	watchyour.tv	799	TVS Mainstreet
+TVSNostalgia.us@SD	watchyour.tv	797	TVS Nostalgia
+TVSNostalgiaMovies.us@SD	watchyour.tv	822	TVS Nostalgia Movies
+TVSQuizShowNetwork.us@SD	watchyour.tv	830	TVS Quiz Show Network
+TVSTallyHo.us@SD	watchyour.tv	826	TVS Tally Ho
+TVSTavern.us@SD	watchyour.tv	795	TVS Tavern
+TVSWesternMovie.us@SD	watchyour.tv	821	TVS Western Movie
+WarnerTVAsia.us@SD	tivie.id	warner	Warner TV Asia
+ClubbingTV.us@France	chaines-tv.orange.fr	1989	Clubbing TV France
+ClubbingTV.us@UK	chaines-tv.orange.fr	1989	Clubbing TV UK
+DeluxeDance.de@SD	sky.com	DE#1439	Deluxe Dance
+MBCFM.ae@SD	sat.tv	1#33#MBC FM	MBC FM
+MuzzOne.kz@SD	epg.iptvx.one	muzzone	MuzzOne
+PartyMix.ro@HD	programetv.ro	party-mix-hd	Party Mix HD
+StingrayEverything80s.ca@SD	xumo.tv	350#99991742	Stingray Everything '80s
+StingrayRockAlternative.ca@SD	distro.tv	35974	Stingray Rock Alternative
+VantageClassic.ee@HD	vantagetv.ee	vclassic	Vantage Classic
+VantageDance.ee@HD	vantagetv.ee	vdance	Vantage Dance
+VantageMusic.ee@HD	vantagetv.ee	vmusic	Vantage Music
+VantageMusic.ee@UK	vantagetv.ee	vmusic	Vantage Music UK
+VantageRock.ee@HD	vantagetv.ee	vrock	Vantage Rock
+VevoRetroRock.us@SD	i.mjh.nz	PlutoTV/us#61d4b38226b8a50007fe03a6	Vevo Retro Rock
+ANews.tr@SD	digiturk.com.tr	501	A News
+AlArabiyaEnglish.sa@SD	shahid.mbc.net	49923569816895	Al Arabiya English
+ArirangUN.kr@SD	arirang.com	CH_Z	Arirang UN
+Belarus24.by@SD	m.tv.sms.cz	TV+Bialorus	Belarus-24
+Belarus24.by@HD	m.tv.sms.cz	TV+Bialorus	Belarus-24 HD
+CBSNews.us	plex.tv	6571f43a1d2aae780d597196	CBS News
+CBSNewsPhilly.us@SD	i.mjh.nz	Roku/all#78a1b45133495e54a0a1377b8e828789	CBS News Philly
+CNAInternational.sg@SD	mytvsuper.com	CCNA	CNA International
+CP24.ca@SD	tvpassport.com	cp24-cablepulse-24/321	CP24
+DijlahTV.iq@SD	elcinema.com	1385	Dijlah TV
+DWEnglish.de	vodafone.pt	2781	DW
+DW.de@English	tvpassport.com	dw-english/426	DW English
+IndiaAhead.in@SD	airtelxstream.in	LIVETV_LIVETVCHANNEL_INDIA_AHEAD	India Ahead
+News12PlusNewYork.us@HD	plex.tv	5fc6f3a62b6f7b002e77ffaa	News12+ New York
+NortheastLive.in@HD	airtelxstream.in	LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE	Northeast Live
+PressTV.ir@SD	sat.tv	1#33#Press TV HD	Press TV
+RTIndia.in@HD	airtelxstream.in	LIVETV_LIVETVCHANNEL_RT	RT India
+SkyNewsAustralia.au	i.mjh.nz	Foxtel/epg#SKY	Sky News Now (AU)
+Telesur.ve@English	anteltv.com.uy	2s68c	Telesur English
+Telesur.ve@EnglishHD	anteltv.com.uy	2s68c	Telesur English HD
+tickerNews.au	i.mjh.nz	Flash/epg#ticker-news	Ticker News
+WFTSTV321.us@HD	tvpassport.com	abc-wfts-tampa-bay-fl/2550	WFTS-TV 32.1
+WPLG101.us@HD	tvpassport.com	abc-wplg-miami-fl/3358	WPLG 10.1
+ComediePlus.fr@SD	canalplus.com	#534	Comedie+
+DoctorWhoClassic.us@US	pluto.tv	5ce4475cd43850831ca91ce7	Doctor Who Classic
+DryBarComedyPlus.us@SD	i.mjh.nz	SamsungTVPlus/us#USAJ30000039U	Dry Bar Comedy+
+HumorMill.us@SD	plex.tv	5fd115b7b7ef8d002dcf1814	Humor Mill
+KevinHartsLOLNetwork.us@SD	plex.tv	628ea9fcffe4cec6361f5310	Kevin Hart's LOL! Network
+SciFi.rs@SD	tv2go.t-2.net	1000614	Sci Fi (Serbia)
+TVSComedyNetwork.us@SD	watchyour.tv	829	TVS Comedy Network
+GSShop.kr@SD	wavve.com	C4201	GS Shop
+JewelryTV.us@SD	tvpassport.com	jewelry-television/3000	Jewelry TV
+OnTV4U.us@SD	tvpassport.com	ontv4u/13142	OnTV4U
+TVSN.au@SD	i.mjh.nz	Foxtel/epg#TVS	TVSN
+Eurosport1.fr@UK	tvireland.ie	275/eurosport-1	Eurosport 1 UK
+Eurosport2.fr@UK	tvireland.ie	1076/eurosport-2	Eurosport 2 UK
+F1Channel.ie@US	plex.tv	6896595a58a6658b3d6a501a	F1 Channel
+FBTV.tr@SD	digiturk.com.tr	55	FB TV
+FIFAPlus.uk@UnitedStates	plex.tv	66628d4a8dfc36b8c8a399c4	FIFA+ United States
+FightBox.nl@SD	horizon.tv	10128	FightBox
+FightBox.nl@HD	orangetv.orange.es	1091	FightBox HD
+FoxSports2.us@HD	tvguide.com	9200009884	Fox Sports 2
+FUELTV.pt@AU	distro.tv	133605	FUEL TV AU
+GamePlus.ca@SD	ontvtonight.com	ca#69027369/gametv	Game+
+GolfChannel.us@SD	tvguide.com	9233005443	Golf Channel (United States)
+KozoomTV.fr@SD	distro.tv	83822	Kozoom TV
+MMATVcom.ru@SD	epg.iptvx.one	m1global	MMA-TV.com
+NauticalChannel.it@SD	epg.iptvx.one	nautical-channel	Nautical Channel
+OmanSportsTV.om@SD	ayn.om	159/قناة-عمان-الرياضية	Oman Sports TV
+SharjahSports.ae@SD	sat.tv	1#38#الشارقة الرياضية	Sharjah Sports
+Sport.kg@SD	epg.iptvx.one	ktrk-sport	Sport (Kyrgyzstan)
+TVSBoxing.us@SD	watchyour.tv	786	TVS Boxing
+TVSClassicSports.us@SD	watchyour.tv	735	TVS Classic Sports
+TVSTurbo.us@SD	watchyour.tv	793	TVS Turbo
+TVSWomenSports.us@SD	watchyour.tv	798	TVS Women Sports
+GemsTV.uk	freeview.co.uk	64257#24448	GemsTV
+HobbyMaker.uk	sky.com	GB#1169	Hobby Maker
+SkyNewsWeather.uk@SD	i.mjh.nz	Flash/epg#sky-news-weather	Sky News Weather
+Pop.uk	tvireland.ie	1897/pop-1	POP
