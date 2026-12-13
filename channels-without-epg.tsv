@@ -1,5 +1,4 @@
 # ALL Stars channels with no TV guide yet. The daily job takes a channel off once it finds a correct guide. group<TAB>channel<TAB>country<TAB>tvg-id<TAB>channel list
-Australia	C31 Melbourne	AU	C31Melbourne.au	Free-TV
 Australia	M4TV	AU	M4TV.au	Free-TV
 Australia	Nine	AU	NineNetwork.au	Free-TV
 Australia	TVSN	AU	TVSN.au	Free-TV
@@ -33,15 +32,9 @@ Australia free-to-air	WNBL 2026/27	AU	mjh-wnbl-202627-fast	i.mjh.nz AU
 Business	30A Investment Pitch	US	30AInvestmentPitch.us@SD	iptv-org
 Business	Ameritrade	US	Ameritrade.us@SD	iptv-org
 Business	Ausbiz	AU	AusbizTV.au	Free-TV
-Business	Bloomberg TV Asia	US	BloombergTV.us@Asia	iptv-org
-Business	Bloomberg TV Asia Live Event	US	BloombergTV.us@AsiaLiveEvent	iptv-org
 Business	Bloomberg TV Australia	US	BloombergTV.us@Australia	iptv-org
-Business	Bloomberg TV EMEA Live Event	US	BloombergTV.us@EMEALiveEvent	iptv-org
-Business	Bloomberg TV Live Event	US	BloombergTV.us@LiveEvent	iptv-org
-Business	Bloomberg TV Politics Live Event	US	BloombergTV.us@PoliticsLiveEvent	iptv-org
 Business	BT TV	IN	BTTV.in@SD	iptv-org
 Business	Business Rockstars	US	BusinessRockstars.us@SD	iptv-org
-Business	CNBC Europe	UK	CNBCEurope.uk	Free-TV
 Business	CNBC Indonesia	ID	CNBCIndonesia.id	Free-TV
 Business	CNBC Mongolia	MN	CNBCMongolia.mn@SD	Free-TV
 Business	DeFiance Media	PR	DeFianceMedia.pr@SD	iptv-org
@@ -50,8 +43,6 @@ Business	FINTECH.TV	US	FINTECHTV.us@HD	iptv-org
 Business	Hong Kong International Business Channel	HK	HongKongInternationalBusinessChannel.hk@SD	iptv-org
 Business	Republic Business	IN	RepublicBusiness.in@SD	iptv-org
 Business	Schwab Network	US	SchwabNetwork.us@SD	iptv-org
-Canada	CPAC (EN)	CA	CPACEnglish.ca	Free-TV
-Canada	CPAC (FR)	CA	CPACFrench.ca	Free-TV
 Canada	ICI Télé HD	CA		Free-TV
 Cartoons & kids	Adult Swim Aqua Teen Hunger Force	US	AdultSwimAquaTeenHungerForce.us@SD	iptv-org
 Cartoons & kids	Adult Swim Primal	US	AdultSwimPrimal.us@SD	iptv-org
@@ -64,29 +55,19 @@ Cartoons & kids	Animax Asia India	SG	AnimaxAsia.sg@India	iptv-org
 Cartoons & kids	Botflix Kids	US	BotflixKids.us@HD	iptv-org
 Cartoons & kids	Cartoon Cartoons	US	CartoonCartoons.us@SD	iptv-org
 Cartoons & kids	Cartoon Classics (Poland)	PL	CartoonClassics.pl@FAST	iptv-org
-Cartoons & kids	Cartoon Network (United States)	US	CartoonNetwork.us@East	iptv-org
-Cartoons & kids	Cartoon Network (United States) HD East	US	CartoonNetwork.us@HDEast	iptv-org
-Cartoons & kids	Cartoon Network Asia HD	SG	CartoonNetworkAsia.sg@HD	iptv-org
 Cartoons & kids	Cartoonito Asia HD	SG	CartoonitoAsia.sg@HD	iptv-org
 Cartoons & kids	Disney Channel (France)	FR	DisneyChannel.fr@SD	iptv-org
-Cartoons & kids	Disney Junior (Romania)	RO	DisneyJunior.ro@SD	iptv-org
-Cartoons & kids	DreamWorks Channel Asia	US	DreamWorksChannelAsia.us@SD	iptv-org
 Cartoons & kids	Free Stuff	US	FreeStuff.us@SD	iptv-org
 Cartoons & kids	Giggle Mug	US	GiggleMug.us@SD	iptv-org
 Cartoons & kids	Hope Channel PROYECTO JA	CR	HopeChannelPROYECTOJA.cr@SD	iptv-org
 Cartoons & kids	Iunior TV	IT	IuniorTV.it@SD	iptv-org
 Cartoons & kids	Kidoodle.TV	CA	KidoodleTV.ca@SD	iptv-org
-Cartoons & kids	KidZone Max SD	EE	KidZoneMax.ee@SD	iptv-org
 Cartoons & kids	Lost Cartoon Treasures	US	LostCartoonTreasures.us@SD	iptv-org
 Cartoons & kids	Lucas & Friends	US	LucasFriends.us@SD	iptv-org
-Cartoons & kids	MBC 3 USA	US	MBC3USA.us@SD	Free-TV
 Cartoons & kids	MCI Television	CO	MCITelevision.co@SD	iptv-org
 Cartoons & kids	MCN6 Music Channel	US	MCN6MusicChannel.us@SD	iptv-org
-Cartoons & kids	Minika Go	TR	MinikaGo.tr@SD	iptv-org
-Cartoons & kids	Minimax (Romania)	RO	Minimax.ro@SD	iptv-org
 Cartoons & kids	My Family	ID	MyFamily.id@SD	iptv-org
 Cartoons & kids	Nick Jr. (Israel)	IL	NickJr.il@SD	iptv-org
-Cartoons & kids	Nickelodeon (Netherlands) HD	NL	Nickelodeon.nl@HD	iptv-org
 Cartoons & kids	Placid	US	Placid.us@EastHD	iptv-org
 Cartoons & kids	pocket.watch	US	pocketwatch.us@SD	iptv-org
 Cartoons & kids	Shin-chan	US	Shinchan.us@SD	iptv-org
@@ -96,20 +77,15 @@ Cartoons & kids	Toon Time	US	ToonTime.us@SD	iptv-org
 Cartoons & kids	TVCARiB Kids & Teens	SX	TVCARiBKidsTeens.sx@SD	iptv-org
 Cartoons & kids	TVOKids	CA	TVOKids.ca@SD	iptv-org
 Cartoons & kids	TVS Family Channel	US	TVSFamilyChannel.us@SD	iptv-org
-Cartoons & kids	TVS Hi Tops	US	TVSHiTops.us@SD	iptv-org
-Cartoons & kids	TVS Pinball Network	US	TVSPinballNetwork.us@SD	iptv-org
 Documentary & science	30A Loomered TV	US	30ALoomeredTV.us@SD	iptv-org
-Documentary & science	AMP 2	US	AMP2.us@SD	iptv-org
 Documentary & science	Atlas	US	Atlas.us@SD	iptv-org
 Documentary & science	ATXN3	US	ATXN3.us@SD	iptv-org
-Documentary & science	Backstage	US	Backstage.us@SD	iptv-org
 Documentary & science	BATV Educational Channel	US	BATVEducationalChannel.us@SD	iptv-org
 Documentary & science	BTB Info	PL	BTBInfo.pl@SD	Free-TV
 Documentary & science	BUTV10	US	BUTV10.us@SD	iptv-org
 Documentary & science	BX Arts	US	BXArts.us@SD	iptv-org
 Documentary & science	BX Culture	US	BXCulture.us@SD	iptv-org
 Documentary & science	Channel S (Bangladesh)	BD	ChannelS.bd@SD	iptv-org
-Documentary & science	Channel S (United Kingdom)	UK	ChannelS.uk@SD	iptv-org
 Documentary & science	Classic Arts Showcase	US	ClassicArtsShowcase.us@SD	iptv-org
 Documentary & science	Cloudflare TV	US	CloudflareTV.us@SD	iptv-org
 Documentary & science	CMAC 2	US	CMAC2.us@SD	iptv-org
@@ -117,27 +93,10 @@ Documentary & science	CreaTV Channel 28	US	CreaTVChannel28.us@SD	iptv-org
 Documentary & science	Crime + Investigation (Romania)	RO	CrimePlusInvestigation.ro@SD	iptv-org
 Documentary & science	CVC Education	US	CVCEducation.us@SD	iptv-org
 Documentary & science	Da Vinci Asia Vietnam	DE	DaVinciAsia.de@Vietnam	iptv-org
-Documentary & science	DD Mizoram	IN	DDMizoram.in@SD	iptv-org
 Documentary & science	DerryTV 23	US	DerryTV23.us@SD	iptv-org
 Documentary & science	Detroit Channel 22	US	DetroitChannel22.us@SD	iptv-org
 Documentary & science	DKN	US	DKN.us@SD	iptv-org
-Documentary & science	DLTV 1	TH	DLTV1.th@SD	iptv-org
-Documentary & science	DLTV 10	TH	DLTV10.th@SD	iptv-org
-Documentary & science	DLTV 11	TH	DLTV11.th@SD	iptv-org
-Documentary & science	DLTV 12	TH	DLTV12.th@SD	iptv-org
-Documentary & science	DLTV 13	TH	DLTV13.th@SD	iptv-org
-Documentary & science	DLTV 14	TH	DLTV14.th@SD	iptv-org
-Documentary & science	DLTV 15	TH	DLTV15.th@SD	iptv-org
-Documentary & science	DLTV 2	TH	DLTV2.th@SD	iptv-org
-Documentary & science	DLTV 3	TH	DLTV3.th@SD	iptv-org
-Documentary & science	DLTV 4	TH	DLTV4.th@SD	iptv-org
-Documentary & science	DLTV 5	TH	DLTV5.th@SD	iptv-org
-Documentary & science	DLTV 6	TH	DLTV6.th@SD	iptv-org
-Documentary & science	DLTV 7	TH	DLTV7.th@SD	iptv-org
-Documentary & science	DLTV 8	TH	DLTV8.th@SD	iptv-org
-Documentary & science	DLTV 9	TH	DLTV9.th@SD	iptv-org
 Documentary & science	Docurama	US	Docurama.us@SD	iptv-org
-Documentary & science	EBS English	KR	EBSEnglish.kr@SD	Free-TV
 Documentary & science	EBS Plus 2	KR	EBSPlus2.kr@SD	Free-TV
 Documentary & science	EET TV	CA	EETTV.ca@SD	iptv-org
 Documentary & science	Flowers TV USA	US	FlowersTVUSA.us@SD	iptv-org
@@ -146,7 +105,6 @@ Documentary & science	FNX KVCR-DT	US	FNX.us@KVCRDT	iptv-org
 Documentary & science	Gillette Public Access Television Channel 189	US	GillettePublicAccessTelevisionChannel189.us@SD	iptv-org
 Documentary & science	GZT	TR	GZT.tr@SD	iptv-org
 Documentary & science	HCTV Educational Access Channel	US	HCTVEducationalAccessChannel.us@SD	iptv-org
-Documentary & science	History Asia	US	HistoryAsia.us@SD	iptv-org
 Documentary & science	HKTV	US	HKTV.us@SD	iptv-org
 Documentary & science	iHypnosis TV	UK	iHypnosisTV.uk@SD	iptv-org
 Documentary & science	Jewish Life Television	US	JewishLifeTelevision.us@SD	iptv-org
@@ -170,7 +128,6 @@ Documentary & science	Montreal Greek TV	CA	MontrealGreekTV.ca@SD	iptv-org
 Documentary & science	MSTV	US	MSTV.us@SD	iptv-org
 Documentary & science	Nashua ETV	US	NashuaETV.us@SD	iptv-org
 Documentary & science	Natick Education Channel	US	NatickEducationChannel.us@SD	iptv-org
-Documentary & science	National Geographic (Romania)	RO	NationalGeographic.ro@SD	iptv-org
 Documentary & science	NCM Educational & Kids Channel	US	NCMEducationalKidsChannel.us@SD	iptv-org
 Documentary & science	Nigbati	NG	Nigbati.ng@SD	iptv-org
 Documentary & science	NTA International	NG	NTAInternational.ng@SD	iptv-org
@@ -178,21 +135,11 @@ Documentary & science	NYXT	US	NYXT.us@SD	iptv-org
 Documentary & science	Olelo 53	US	Olelo53.us@SD	iptv-org
 Documentary & science	Pamir TV	CA	PamirTV.ca@SD	iptv-org
 Documentary & science	Pardesi TV	CA	PardesiTV.ca@SD	iptv-org
-Documentary & science	PBS	US	PBS.us@East	iptv-org
-Documentary & science	PBS KETS	US	PBS.us@KETS	iptv-org
-Documentary & science	PBS KHET	US	PBS.us@KHET	iptv-org
 Documentary & science	PBS Kids Alaska	US	PBSKidsAlaska.us@SD	iptv-org
 Documentary & science	PBS Kids Eastern/Central	US	PBSKidsEasternCentral.us@SD	iptv-org
 Documentary & science	PBS Kids Hawaii	US	PBSKidsHawaii.us@SD	iptv-org
 Documentary & science	PBS Kids Mountain	US	PBSKidsMountain.us@SD	iptv-org
 Documentary & science	PBS Kids Pacific	US	PBSKidsPacific.us@SD	iptv-org
-Documentary & science	PBS KMOS-TV	US	PBS.us@KMOSTV	iptv-org
-Documentary & science	PBS KQED	US	PBS.us@KQED	iptv-org
-Documentary & science	PBS KUON-TV	US	PBS.us@KUONTV	iptv-org
-Documentary & science	PBS KVIE	US	PBS.us@KVIE	iptv-org
-Documentary & science	PBS WEDQ	US	PBS.us@WEDQ	iptv-org
-Documentary & science	PBS WJXT	US	PBS.us@WJXT	iptv-org
-Documentary & science	PBS WNJT	US	PBS.us@WNJT	iptv-org
 Documentary & science	PSD TV	US	PSDTV.us@SD	iptv-org
 Documentary & science	Qausain TV	NG	QausainTV.ng@SD	iptv-org
 Documentary & science	Red Apple 21	US	RedApple21.us@SD	iptv-org
@@ -201,13 +148,10 @@ Documentary & science	SMCTV Channel 24	US	SMCTVChannel24.us@SD	iptv-org
 Documentary & science	St Lucie Public Schools	US	StLuciePublicSchools.us@SD	iptv-org
 Documentary & science	StoryChannel TV	MA	StoryChannelTV.ma@SD	iptv-org
 Documentary & science	Telepace 2	IT	Telepace2.it@SD	Free-TV
-Documentary & science	Total Crime	CA	TotalCrime.ca@CA	iptv-org
 Documentary & science	Trishul Broadcasting Network	SR	TrishulBroadcastingNetwork.sr@SD	iptv-org
-Documentary & science	TRT Belgesel	TR	TRTBelgesel.tr@SD	iptv-org
 Documentary & science	TUTV	US	TUTV.us@SD	iptv-org
 Documentary & science	UCTV	US	UCTV.us@SD	iptv-org
 Documentary & science	Vyas Channel	IN	VyasChannel.in@SD	iptv-org
-Documentary & science	World Channel WGTV	US	WorldChannel.us@WGTV	iptv-org
 Documentary & science	WPS-TV	US	WPSTV.us@SD	iptv-org
 Documentary & science	zenith	FR	zenith.fr@HD	iptv-org
 Entertainment	30A Georgia Hollywood Review	US	30AGeorgiaHollywoodReview.us@SD	iptv-org
@@ -228,27 +172,17 @@ Entertainment	AXN White (United States)	US	AXNWhite.us@SD	iptv-org
 Entertainment	Bark TV	US	BarkTV.us@SD	iptv-org
 Entertainment	BBC First Romania	UK	BBCFirst.uk@Romania	iptv-org
 Entertainment	Celeb TV UK	UK	CelebTVUK.uk@HD	iptv-org
-Entertainment	Channel 200	NZ	Channel200.nz@SD	iptv-org
-Entertainment	Chile Channel	CL	ChileChannel.cl@SD	iptv-org
 Entertainment	Entertainment Tonight	US	EntertainmentTonight.us@SD	iptv-org
-Entertainment	ES.TV	US	ESTV.us@SD	iptv-org
 Entertainment	FORT TV	UG	FORTTV.ug@SD	iptv-org
 Entertainment	Freebie TV	US	FreebieTV.us@SD	iptv-org
-Entertainment	FX (United States)	US	FX.us@East	iptv-org
-Entertainment	Gametoon	NL	Gametoon.nl@SD	iptv-org
 Entertainment	Gex TV	CR	GexTV.cr@HD	iptv-org
-Entertainment	Iris	IT	Iris.it@SD	iptv-org
-Entertainment	Iris HD	IT	Iris.it@HD	Free-TV
 Entertainment	Island Luck TV	BS	IslandLuckTV.bs@SD	iptv-org
 Entertainment	K-Content by CJ ENM	US	KContentbyCJENM.us@SD	iptv-org
 Entertainment	Kingsview TV	NG	KingsviewTV.ng@SD	iptv-org
 Entertainment	M Entertainment Channel	MM	MEntertainmentChannel.mm@SD	iptv-org
 Entertainment	MCN6 Main Channel	US	MCN6MainChannel.us@SD	iptv-org
 Entertainment	Merit Street	US	MeritStreet.us@SD	iptv-org
-Entertainment	meWATCH LIVE 1	SG	meWATCHLIVE1.sg@SD	iptv-org
 Entertainment	MHZ	CA	MHZ.ca@SD	iptv-org
-Entertainment	MTV (Netherlands)	NL	MTV.nl@SD	iptv-org
-Entertainment	NBCLX	US	NBCLX.us@SD	iptv-org
 Entertainment	Nos Pais	CW	NosPais.cw@SD	iptv-org
 Entertainment	NuView TV	ZA	NuViewTV.za@SD	iptv-org
 Entertainment	Olelo 55	US	Olelo55.us@SD	iptv-org
@@ -257,18 +191,15 @@ Entertainment	OTV (Ghana)	GH	OTV.gh@SD	iptv-org
 Entertainment	Popstar! TV	US	PopstarTV.us@SD	iptv-org
 Entertainment	RTNB Divertissement	BI	RTNBDivertissement.bi@SD	iptv-org
 Entertainment	Smash Radio TT	TT	SmashRadioTT.tt@HD	iptv-org
-Entertainment	Star Vijay UK	IN	StarVijay.in@UK	iptv-org
 Entertainment	Talkin Live Classics TV	US	TalkinLiveClassicsTV.us@SD	iptv-org
 Entertainment	Turismo HD	DO	TurismoHD.do@HD	iptv-org
 Entertainment	TV Today Janakpur	NP	TVTodayJanakpur.np@SD	iptv-org
 Entertainment	TVCARiB	SX	TVCARiB.sx@SD	iptv-org
 Entertainment	TVS Flashback Network	US	TVSFlashbackNetwork.us@SD	iptv-org
 Entertainment	TVS Vintage Network	US	TVSVintageNetwork.us@SD	iptv-org
-Entertainment	Undercover Boss Global	US	UndercoverBossGlobal.us@UK	iptv-org
 Entertainment	Young Hollywood	US	YoungHollywood.us@SD	iptv-org
 Entertainment	Youtoo America KVVB-LD	US	YoutooAmerica.us@KVVBLD	iptv-org
 Entertainment	YTA TV	US	YTATV.us@SD	iptv-org
-Faith	3ABN English	US	3ABNEnglish.us@SD	iptv-org
 Faith	3ABN TV Uganda	UG	3ABNTVUganda.ug@SD	iptv-org
 Faith	ABN Africa	US	ABNAfrica.us@SD	iptv-org
 Faith	ACNN	NG	ACNN.ng@SD	iptv-org
@@ -302,16 +233,12 @@ Faith	Cornerstone TV	US	CornerstoneTV.us@SD	iptv-org
 Faith	Coza TV	NG	CozaTV.ng@SD	iptv-org
 Faith	CTN (United States)	US	CTN.us@SD	iptv-org
 Faith	Dare To Dream Network	US	DareToDreamNetwork.us@SD	iptv-org
-Faith	Daystar TV WSLF-LD	US	DaystarTV.us@WSLFLD	iptv-org
 Faith	DG:TV	AU	DGTV.au@HD	iptv-org
 Faith	Dr. Gene Scott	US	DrGeneScott.us@SD	iptv-org
 Faith	Dunamis TV	NG	DunamisTV.ng@SD	iptv-org
 Faith	Elevation Church Network	US	ElevationChurchNetwork.us@HD	iptv-org
-Faith	EWTN (United States)	US	EWTN.us@English	iptv-org
 Faith	EWTN (United States) Africa-Asia	US	EWTN.us@AfricaAsia	iptv-org
 Faith	EWTN (United States) Asia-Pacific	US	EWTN.us@AsiaPacific	iptv-org
-Faith	EWTN (United States) Canada	US	EWTN.us@Canada	iptv-org
-Faith	EWTN (United States) Europe	US	EWTN.us@Europe	iptv-org
 Faith	Faith Africa	ZA	FaithAfrica.za@SD	iptv-org
 Faith	Faith TV	US	FaithTV.us@SD	iptv-org
 Faith	Faith UK	UK	FaithUK.uk@SD	iptv-org
@@ -325,7 +252,6 @@ Faith	GNF TV	ZA	GNFTV.za@SD	iptv-org
 Faith	GNN TV	JM	GNNTV.jm@SD	iptv-org
 Faith	GOD TV Asia	UK	GODTVAsia.uk@SD	iptv-org
 Faith	God's Learning Channel KPCB-DT	US	GodsLearningChannel.us@KPCBDT	iptv-org
-Faith	GoodLife 45	US	GoodLife45.us@SD	iptv-org
 Faith	Gospel Truth TV	US	GospelTruthTV.us@SD	iptv-org
 Faith	Grace Network	PK	GraceNetwork.pk@SD	iptv-org
 Faith	Greater Love TV	US	GreaterLoveTV.us@SD	iptv-org
@@ -339,7 +265,6 @@ Faith	Hope Channel Ghana	GH	HopeChannelGhana.gh@SD	iptv-org
 Faith	Hope Channel India	IN	HopeChannelIndia.in@SD	iptv-org
 Faith	Hope Channel Inter-America English	US	HopeChannelInterAmericaEnglish.us@SD	iptv-org
 Faith	Hope Channel International	US	HopeChannelInternational.us@SD	iptv-org
-Faith	Hope Channel North America	US	HopeChannelNorthAmerica.us@SD	iptv-org
 Faith	Hope Channel Philippines	PH	HopeChannelPhilippines.ph@SD	iptv-org
 Faith	IIPC TV	CA	IIPCTV.ca@SD	iptv-org
 Faith	Imam Hussein TV 3	IQ	ImamHusseinTV3.iq@SD	iptv-org
@@ -364,7 +289,6 @@ Faith	LLBN His Word	US	LLBNHisWord.us@SD	iptv-org
 Faith	Logos TV English	US	LogosTVEnglish.us@SD	iptv-org
 Faith	LoveWorld USA	NG	LoveWorldUSA.ng@SD	iptv-org
 Faith	LoveworldSAT	NG	LoveworldSAT.ng@SD	iptv-org
-Faith	Madani Channel English	PK	MadaniChannelEnglish.pk@SD	iptv-org
 Faith	Mahaasin TV	TZ	MahaasinTV.tz@SD	iptv-org
 Faith	Mana Church Online	PT	ManaChurchOnline.pt@SD	iptv-org
 Faith	Maria Vision USA	US	MariaVisionUSA.us@SD	iptv-org
@@ -387,7 +311,6 @@ Faith	MTA8 America	UK	MTA8America.uk@SD	iptv-org
 Faith	Munnaaru	MV	Munnaaru.mv@SD	iptv-org
 Faith	Muslim Network TV	US	MuslimNetworkTV.us@SD	iptv-org
 Faith	My Righteous TV	CM	MyRighteousTV.cm@SD	iptv-org
-Faith	Noor TV (United Kingdom)	UK	NoorTV.uk@SD	iptv-org
 Faith	Noursat English	LB	NoursatEnglish.lb@SD	Free-TV
 Faith	NRBTV	US	NRBTV.us@SD	iptv-org
 Faith	OCN TV	US	OCNTV.us@SD	iptv-org
@@ -405,7 +328,6 @@ Faith	Salt TV	UG	SaltTV.ug@SD	iptv-org
 Faith	Sankhya TV	TT	SankhyaTV.tt@SD	iptv-org
 Faith	SBN TV	US	SBNTV.us@SD	iptv-org
 Faith	SBN TV Global	US	SBNTVGlobal.us@SD	iptv-org
-Faith	SBN TV International	US	SBNTVInternational.us@SD	iptv-org
 Faith	Seraphim TV	ZA	SeraphimTV.za@SD	iptv-org
 Faith	Shalom World	US	ShalomWorld.us@NorthAmerica	iptv-org
 Faith	Shalom World Australia	US	ShalomWorld.us@Australia	iptv-org
@@ -433,23 +355,18 @@ Food, travel & lifestyle	AKC TV Meet the Breeds	US	AKCTVMeettheBreeds.us@SD	iptv
 Food, travel & lifestyle	AKC TV Puppies	US	AKCTVPuppies.us@SD	iptv-org
 Food, travel & lifestyle	ANIMAL KINGDOM	DE	ANIMALKINGDOM.de@SD	iptv-org
 Food, travel & lifestyle	Aruba.TV	AW	ArubaTV.aw@SD	iptv-org
-Food, travel & lifestyle	Asian Food Network Vietnam	SG	AsianFoodNetwork.sg@Vietnam	iptv-org
 Food, travel & lifestyle	Aspire TV Life	US	AspireTVLife.us@SD	iptv-org
 Food, travel & lifestyle	Better Health TV	US	BetterHealthTV.us@SD	iptv-org
 Food, travel & lifestyle	Better Life Nature Channel	US	BetterLifeNatureChannel.us@SD	iptv-org
 Food, travel & lifestyle	Bizz TV	TT	BizzTV.tt@SD	iptv-org
 Food, travel & lifestyle	Chef Champion	US	ChefChampion.us@SD	iptv-org
 Food, travel & lifestyle	Chef Roc Show	US	ChefRocShow.us@SD	iptv-org
-Food, travel & lifestyle	Chefi.ro HD	RO	Chefiro.ro@HD	iptv-org
 Food, travel & lifestyle	DroneTV	US	DroneTV.us@SD	iptv-org
 Food, travel & lifestyle	Duck Hunting TV	US	DuckHuntingTV.us@SD	iptv-org
 Food, travel & lifestyle	Fashion Finds	US	FashionFinds.us@SD	iptv-org
-Food, travel & lifestyle	FashionTV Europe	FR	FashionTVEurope.fr@SD	iptv-org
 Food, travel & lifestyle	FashionTV Secrets	FR	FashionTVSecrets.fr@HD	iptv-org
 Food, travel & lifestyle	FunBox UHD SD	NL	FunBoxUHD.nl@SD	iptv-org
 Food, travel & lifestyle	Global Fashion Channel	US	GlobalFashionChannel.us@SD	iptv-org
-Food, travel & lifestyle	HGTV Asia	US	HGTVAsia.us@SD	iptv-org
-Food, travel & lifestyle	Horse & Country TV	UK	HorseCountryTV.uk@SD	iptv-org
 Food, travel & lifestyle	In the Kitchen	US	IntheKitchen.us@SD	iptv-org
 Food, travel & lifestyle	Jamaica Travel Channel	JM	JamaicaTravelChannel.jm@SD	iptv-org
 Food, travel & lifestyle	Kaloopy TV	US	KaloopyTV.us@SD	iptv-org
@@ -460,10 +377,8 @@ Food, travel & lifestyle	Maldives TV	MV	MaldivesTV.mv@SD	iptv-org
 Food, travel & lifestyle	Master Chefs Academy TV	UK	MasterChefsAcademyTV.uk@HD	iptv-org
 Food, travel & lifestyle	Monte Carlo Digital Television	FR	MonteCarloDigitalTelevision.fr@HD	iptv-org
 Food, travel & lifestyle	MyDestination.TV	US	MyDestinationTV.us@SD	iptv-org
-Food, travel & lifestyle	MyZen TV	FR	MyZenTV.fr@SD	iptv-org
 Food, travel & lifestyle	NowMedia Television	US	NowMediaTelevision.us@HD	iptv-org
 Food, travel & lifestyle	Outdoor America	US	OutdoorAmerica.us@SD	iptv-org
-Food, travel & lifestyle	Outdoor Channel Vietnam	US	OutdoorChannel.us@Vietnam	iptv-org
 Food, travel & lifestyle	Palm Beaches TV	US	PalmBeachesTV.us@SD	iptv-org
 Food, travel & lifestyle	Peer TV South Tyrol	IT	PeerTVSouthTyrol.it@SD	Free-TV
 Food, travel & lifestyle	Plous TV	VE	PlousTV.ve@SD	iptv-org
@@ -480,7 +395,6 @@ Food, travel & lifestyle	Swamiji TV Australian	AT	SwamijiTVAustralian.at@SD	iptv
 Food, travel & lifestyle	Swamiji TV European	AT	SwamijiTVEuropean.at@SD	iptv-org
 Food, travel & lifestyle	Tanzania Safari Channel	TZ	TanzaniaSafariChannel.tz@SD	iptv-org
 Food, travel & lifestyle	TVS Travel Network	US	TVSTravelNetwork.us@SD	iptv-org
-Food, travel & lifestyle	Yachting TV	CZ	YachtingTV.cz@SD	iptv-org
 Ireland	98FM	IE	98fm.com	Free-TV
 Ireland	Classic Hits	IE	classichits.ie	Free-TV
 Ireland	Dublin's Q102	IE	q102.ie	Free-TV
@@ -495,38 +409,6 @@ Local & other	3.16 Channel	SA	316Channel.sa@SD	iptv-org
 Local & other	3HD	TH	3HD.th@SD	iptv-org
 Local & other	3TV	US	3TV.us@KTVK	iptv-org
 Local & other	A2i TV	IT	A2iTV.it@SD	iptv-org
-Local & other	ABC KAAL	US	ABC.us@KAAL	iptv-org
-Local & other	ABC KATC	US	ABC.us@KATC	iptv-org
-Local & other	ABC KERO-TV	US	ABC.us@KEROTV	iptv-org
-Local & other	ABC KGTV	US	ABC.us@KGTV	iptv-org
-Local & other	ABC KGUN-TV	US	ABC.us@KGUNTV	iptv-org
-Local & other	ABC KITV	US	ABC.us@KITV	iptv-org
-Local & other	ABC KIVI-TV	US	ABC.us@KIVITV	iptv-org
-Local & other	ABC KMGH-TV	US	ABC.us@KMGHTV	iptv-org
-Local & other	ABC KRGV-TV	US	ABC.us@KRGVTV	iptv-org
-Local & other	ABC KSTP-TV	US	ABC.us@KSTPTV	iptv-org
-Local & other	ABC KTRK-TV	US	ABC.us@KTRKTV	iptv-org
-Local & other	ABC KXXV	US	ABC.us@KXXV	iptv-org
-Local & other	ABC TV ACT	AU	ABCTV.au@ACT	iptv-org
-Local & other	ABC TV NT	AU	ABCTV.au@NT	iptv-org
-Local & other	ABC TV QLD	AU	ABCTV.au@QLD	iptv-org
-Local & other	ABC TV SA	AU	ABCTV.au@SA	iptv-org
-Local & other	ABC TV TAS	AU	ABCTV.au@TAS	iptv-org
-Local & other	ABC TV VIC	AU	ABCTV.au@VIC	iptv-org
-Local & other	ABC TV WA	AU	ABCTV.au@WA	iptv-org
-Local & other	ABC WBAY-TV	US	ABC.us@WBAYTV	iptv-org
-Local & other	ABC WBRZ-TV	US	ABC.us@WBRZTV	iptv-org
-Local & other	ABC WCPO-TV	US	ABC.us@WCPOTV	iptv-org
-Local & other	ABC WDIO-DT	US	ABC.us@WDIODT	iptv-org
-Local & other	ABC WEWS-TV	US	ABC.us@WEWSTV	iptv-org
-Local & other	ABC WFTV	US	ABC.us@WFTV	iptv-org
-Local & other	ABC WMAR-TV	US	ABC.us@WMARTV	iptv-org
-Local & other	ABC WSB-TV	US	ABC.us@WSBTV	iptv-org
-Local & other	ABC WSOC-TV	US	ABC.us@WSOCTV	iptv-org
-Local & other	ABC WTVQ-DT	US	ABC.us@WTVQDT	iptv-org
-Local & other	ABC WTXL-TV	US	ABC.us@WTXLTV	iptv-org
-Local & other	ABC WWAY	US	ABC.us@WWAY	iptv-org
-Local & other	ABC WWSB	US	ABC.us@WWSB	iptv-org
 Local & other	Access 19	US	Access19.us@SD	iptv-org
 Local & other	Access 4 PAC	US	Access4PAC.us@SD	iptv-org
 Local & other	Access Humboldt	US	AccessHumboldt.us@SD	iptv-org
@@ -541,7 +423,6 @@ Local & other	Adinkra TV	GH	AdinkraTV.gh@SD	iptv-org
 Local & other	Afaq TV	IQ	AfaqTV.iq@SD	iptv-org
 Local & other	Afroturk TV	TR	AfroturkTV.tr@SD	iptv-org
 Local & other	AFTV	US	AFTV.us@SD	iptv-org
-Local & other	Ajman TV	AE	AjmanTV.ae@SD	Free-TV
 Local & other	Akaku 53	US	Akaku53.us@SD	iptv-org
 Local & other	Akaku 54	US	Akaku54.us@SD	iptv-org
 Local & other	Akaku 55	US	Akaku55.us@SD	iptv-org
@@ -559,7 +440,6 @@ Local & other	BATV	US	BATV.us@SD	iptv-org
 Local & other	BATV Government Channel	US	BATVGovernmentChannel.us@SD	iptv-org
 Local & other	BATV Government TV	US	BATVGovernmentTV.us@SD	iptv-org
 Local & other	BATV Public Channel	US	BATVPublicChannel.us@SD	iptv-org
-Local & other	BBC Red Button 1	UK	BBCRedButton1.uk@SD	iptv-org
 Local & other	BBC Red Button 10	UK	BBCRedButton10.uk@SD	iptv-org
 Local & other	BBC Red Button 11	UK	BBCRedButton11.uk@SD	iptv-org
 Local & other	BBC Red Button 12	UK	BBCRedButton12.uk@SD	iptv-org
@@ -619,27 +499,6 @@ Local & other	CBC Television CBXT-DT	CA	CBCTelevision.ca@CBXTDT	iptv-org
 Local & other	CBC Television CFYK-DT	CA	CBCTelevision.ca@CFYKDT	iptv-org
 Local & other	CBC TV8	BB	CBCTV8.bb@SD	iptv-org
 Local & other	CBN TV	VG	CBNTV.vg@SD	iptv-org
-Local & other	CBS KBZK	US	CBS.us@KBZK	iptv-org
-Local & other	CBS KIRO-TV	US	CBS.us@KIROTV	iptv-org
-Local & other	CBS KMOV	US	CBS.us@KMOV	iptv-org
-Local & other	CBS KMTV-TV	US	CBS.us@KMTVTV	iptv-org
-Local & other	CBS KOLD-TV	US	CBS.us@KOLDTV	iptv-org
-Local & other	CBS KPAX-TV	US	CBS.us@KPAXTV	iptv-org
-Local & other	CBS KRTV	US	CBS.us@KRTV	iptv-org
-Local & other	CBS KTVQ	US	CBS.us@KTVQ	iptv-org
-Local & other	CBS KWTV-DT	US	CBS.us@KWTVDT	iptv-org
-Local & other	CBS KZTV	US	CBS.us@KZTV	iptv-org
-Local & other	CBS WANF	US	CBS.us@WANF	iptv-org
-Local & other	CBS WCBI-TV	US	CBS.us@WCBITV	iptv-org
-Local & other	CBS WDBJ	US	CBS.us@WDBJ	iptv-org
-Local & other	CBS WDEF-TV	US	CBS.us@WDEFTV	iptv-org
-Local & other	CBS WFSB	US	CBS.us@WFSB	iptv-org
-Local & other	CBS WHIO-TV	US	CBS.us@WHIOTV	iptv-org
-Local & other	CBS WJAX-TV	US	CBS.us@WJAXTV	iptv-org
-Local & other	CBS WKYT-TV	US	CBS.us@WKYTTV	iptv-org
-Local & other	CBS WTKR	US	CBS.us@WTKR	iptv-org
-Local & other	CBS WTVR-TV	US	CBS.us@WTVRTV	iptv-org
-Local & other	CBS WVLT-TV	US	CBS.us@WVLTTV	iptv-org
 Local & other	CC-TV	US	CCTV.us@SD	iptv-org
 Local & other	CCTV-4 America	CN	CCTV4America.cn@SD	iptv-org
 Local & other	CCTV-4 Europe	CN	CCTV4Europe.cn@SD	iptv-org
@@ -650,13 +509,6 @@ Local & other	CFM TV Channel 98	US	CFMTVChannel98.us@SD	iptv-org
 Local & other	CGTV	US	CGTV.us@SD	iptv-org
 Local & other	Channel 10 (United States)	US	Channel10.us@SD	iptv-org
 Local & other	Channel 18 GAC	US	Channel18GAC.us@SD	iptv-org
-Local & other	Channel 4 (United Kingdom)	UK	Channel4.uk@UK	iptv-org
-Local & other	Channel 44	AU	Channel44.au@SD	iptv-org
-Local & other	Channel 5 (Singapore)	SG	Channel5.sg@SD	iptv-org
-Local & other	Channel 9 (Australia)	AU	Channel9.au@Sydney	iptv-org
-Local & other	Channel 9 (Australia) Adelaide	AU	Channel9.au@Adelaide	iptv-org
-Local & other	Channel 9 (Australia) Brisbane	AU	Channel9.au@Brisbane	iptv-org
-Local & other	Channel 9 (Australia) Perth	AU	Channel9.au@Perth	iptv-org
 Local & other	City of Fairfield Channel 26	US	CityofFairfieldChannel26.us@SD	iptv-org
 Local & other	City of Fort Pierce	US	CityofFortPierce.us@SD	iptv-org
 Local & other	City of Loveland TV	US	CityofLovelandTV.us@SD	iptv-org
@@ -698,9 +550,6 @@ Local & other	Cypress Channel 36	US	CypressChannel36.us@SD	iptv-org
 Local & other	DBS TV	LC	DBSTV.lc@SD	iptv-org
 Local & other	DC Council Hearing Room 120	US	DCCouncilHearingRoom120.us@SD	iptv-org
 Local & other	DCC	US	DCC.us@SD	iptv-org
-Local & other	DD Assam	IN	DDAssam.in@SD	iptv-org
-Local & other	DD Meghalaya	IN	DDMeghalaya.in@SD	iptv-org
-Local & other	DD Nagaland	IN	DDNagaland.in@SD	iptv-org
 Local & other	DellaTV	IT	DellaTV.it@HD	iptv-org
 Local & other	Denver 8 TV	US	Denver8TV.us@SD	iptv-org
 Local & other	Der TV	UK	DerTV.uk@SD	iptv-org
@@ -712,48 +561,17 @@ Local & other	District of Columbia Network	US	DistrictofColumbiaNetwork.us@SD	ip
 Local & other	Diya TV	US	DiyaTV.us@SD	iptv-org
 Local & other	Don de Dieu TV	NG	DondeDieuTV.ng@SD	iptv-org
 Local & other	Dr Pal TV	SA	DrPalTV.sa@SD	iptv-org
-Local & other	DTV-8	GY	DTV8.gy@SD	iptv-org
 Local & other	Dungeon TV	US	DungeonTV.us@SD	iptv-org
 Local & other	EbS+	BE	EbSPlus.be@SD	iptv-org
 Local & other	Energia TV	BQ	EnergiaTV.bq@SD	iptv-org
 Local & other	ERi-TV 1	ER	ERiTV1.er@SD	iptv-org
 Local & other	Escambia County TV	US	EscambiaCountyTV.us@SD	iptv-org
-Local & other	Fast TV	US	FastTV.us@SD	iptv-org
 Local & other	FC Public Media	US	FCPublicMedia.us@SD	iptv-org
 Local & other	FCTV	US	FCTV.us@SD	iptv-org
 Local & other	Fernandina Beach Channel	US	FernandinaBeachChannel.us@SD	iptv-org
 Local & other	FGTV (United States)	US	FGTV.us@SD	iptv-org
 Local & other	FilAmTV Network	US	FilAmTVNetwork.us@HD	iptv-org
 Local & other	Fortis TV	NG	FortisTV.ng@SD	iptv-org
-Local & other	Fox (United States) KBSI	US	Fox.us@KBSI	iptv-org
-Local & other	Fox (United States) KCPQ	US	Fox.us@KCPQ	iptv-org
-Local & other	Fox (United States) KDFW	US	Fox.us@KDFW	iptv-org
-Local & other	Fox (United States) KMSP-TV	US	Fox.us@KMSPTV	iptv-org
-Local & other	Fox (United States) KRIV	US	Fox.us@KRIV	iptv-org
-Local & other	Fox (United States) KSAZ-TV	US	Fox.us@KSAZTV	iptv-org
-Local & other	Fox (United States) KSTU	US	Fox.us@KSTU	iptv-org
-Local & other	Fox (United States) KTBC	US	Fox.us@KTBC	iptv-org
-Local & other	Fox (United States) KTTV	US	Fox.us@KTTV	iptv-org
-Local & other	Fox (United States) KVVU-TV	US	Fox.us@KVVUTV	iptv-org
-Local & other	Fox (United States) WAGA-TV	US	Fox.us@WAGATV	iptv-org
-Local & other	Fox (United States) WALA-TV	US	Fox.us@WALATV	iptv-org
-Local & other	Fox (United States) WBRC	US	Fox.us@WBRC	iptv-org
-Local & other	Fox (United States) WDRB	US	Fox.us@WDRB	iptv-org
-Local & other	Fox (United States) WFTX-TV	US	Fox.us@WFTXTV	iptv-org
-Local & other	Fox (United States) WFXT	US	Fox.us@WFXT	iptv-org
-Local & other	Fox (United States) WHBQ-TV	US	Fox.us@WHBQTV	iptv-org
-Local & other	Fox (United States) WHNS	US	Fox.us@WHNS	iptv-org
-Local & other	Fox (United States) WITI	US	Fox.us@WITI	iptv-org
-Local & other	Fox (United States) WJBK	US	Fox.us@WJBK	iptv-org
-Local & other	Fox (United States) WNYW	US	Fox.us@WNYW	iptv-org
-Local & other	Fox (United States) WTTG	US	Fox.us@WTTG	iptv-org
-Local & other	Fox (United States) WTVT	US	Fox.us@WTVT	iptv-org
-Local & other	Fox (United States) WTXF-TV	US	Fox.us@WTXFTV	iptv-org
-Local & other	Fox (United States) WVUE-DT	US	Fox.us@WVUEDT	iptv-org
-Local & other	Fox (United States) WXIX-TV	US	Fox.us@WXIXTV	iptv-org
-Local & other	Fox (United States) WXMI	US	Fox.us@WXMI	iptv-org
-Local & other	Fox (United States) WXXV-TV	US	Fox.us@WXXVTV	iptv-org
-Local & other	FX (Turkiye)	TR	FX.tr@HD	iptv-org
 Local & other	G10TV	US	G10TV.us@SD	iptv-org
 Local & other	Galveston County TV	US	GalvestonCountyTV.us@SD	iptv-org
 Local & other	GCO.tv	US	GCOtv.us@SD	iptv-org
@@ -768,7 +586,6 @@ Local & other	GTN Canada	CA	GTNCanada.ca@SD	iptv-org
 Local & other	GTV (Ghana)	GH	GTV.gh@SD	iptv-org
 Local & other	Hala London	UK	HalaLondon.uk@SD	iptv-org
 Local & other	Hard Knocks Fighting Championship	PL	HardKnocksFightingChampionship.pl@SD	Free-TV
-Local & other	HBO Signature Latin America	US	HBOSignatureLatinAmerica.us@SD	iptv-org
 Local & other	HBTV	US	HBTV.us@SD	iptv-org
 Local & other	HCTV Government Channel	US	HCTVGovernmentChannel.us@SD	iptv-org
 Local & other	HCTV Public Access Channel	US	HCTVPublicAccessChannel.us@SD	iptv-org
@@ -790,7 +607,6 @@ Local & other	Kentucky Educational Television WKMJ-TV	US	KentuckyEducationalTele
 Local & other	Kentucky Educational Television WKPC-TV	US	KentuckyEducationalTelevision.us@WKPCTV	iptv-org
 Local & other	Kern County TV	US	KernCountyTV.us@SD	iptv-org
 Local & other	KFON TV	US	KFONTV.us@SD	iptv-org
-Local & other	KNXV-TV 61.1	US	KNXVTV611.us@HD	iptv-org
 Local & other	KOCT Channel 18	US	KOCTChannel18.us@SD	iptv-org
 Local & other	Kordia TV	NZ	KordiaTV.nz@SD	iptv-org
 Local & other	Kpop Mix	AR	KpopMix.ar@SD	iptv-org
@@ -803,11 +619,9 @@ Local & other	Lake Havasu City 4	US	LakeHavasuCity4.us@SD	iptv-org
 Local & other	LakeFront TV	US	LakeFrontTV.us@SD	iptv-org
 Local & other	Lakewood Channel 8	US	LakewoodChannel8.us@SD	iptv-org
 Local & other	Las Vegas Tonight with Dale Davidson	US	LasVegasTonightwithDaleDavidson.us@HD	iptv-org
-Local & other	Latest TV	UK	LatestTV.uk@SD	iptv-org
 Local & other	Latino Channel TV	US	LatinoChannelTV.us@HD	iptv-org
 Local & other	Legislative Assembly of British Columbia	CA	LegislativeAssemblyofBritishColumbia.ca@SD	iptv-org
 Local & other	Legislative Assembly of British Columbia Committee A	CA	LegislativeAssemblyofBritishColumbiaCommitteeA.ca@SD	iptv-org
-Local & other	Legislative Assembly of Ontario	CA	LegislativeAssemblyofOntario.ca@SD	iptv-org
 Local & other	Legislative Assembly TV Nunavut	CA	LegislativeAssemblyTVNunavut.ca@SD	iptv-org
 Local & other	Leominster TV Government	US	LeominsterTVGovernment.us@SD	iptv-org
 Local & other	Leominster TV Public	US	LeominsterTVPublic.us@SD	iptv-org
@@ -816,19 +630,13 @@ Local & other	LGTV	US	LGTV.us@SD	iptv-org
 Local & other	Littleton 8 TV	US	Littleton8TV.us@SD	iptv-org
 Local & other	Lixdof TV	GH	LixdofTV.gh@SD	iptv-org
 Local & other	Lotus TV	MO	LotusTV.mo@SD	iptv-org
-Local & other	Mangystay	KZ	Mangystay.kz@SD	iptv-org
 Local & other	Martin County TV	US	MartinCountyTV.us@SD	iptv-org
-Local & other	MBC 1 USA	US	MBC1USA.us@SD	iptv-org
 Local & other	MBTV	US	MBTV.us@SD	iptv-org
 Local & other	Midpen Media Center Channel 26	US	MidpenMediaCenterChannel26.us@SD	iptv-org
 Local & other	Midpen Media Center Channel 29	US	MidpenMediaCenterChannel29.us@SD	iptv-org
 Local & other	Mindanow Network	PH	MindanowNetwork.ph@HD	iptv-org
 Local & other	MMTV	MV	MMTV.mv@SD	iptv-org
 Local & other	MNB World	MN	MNBWorld.mn@SD	iptv-org
-Local & other	MNT KCTV	US	MNT.us@KCTV	iptv-org
-Local & other	MNT KPTV	US	MNT.us@KPTV	iptv-org
-Local & other	MNT WFLD	US	MNT.us@WFLD	iptv-org
-Local & other	MNT WOIO	US	MNT.us@WOIO	iptv-org
 Local & other	Monroe Community Media Public Access Channel	US	MonroeCommunityMediaPublicAccessChannel.us@SD	iptv-org
 Local & other	Monroe County TV	US	MonroeCountyTV.us@SD	iptv-org
 Local & other	Montgomery Channel	US	MontgomeryChannel.us@SD	iptv-org
@@ -840,30 +648,7 @@ Local & other	NACTV	CA	NACTV.ca@SD	iptv-org
 Local & other	Natick Government Channel	US	NatickGovernmentChannel.us@SD	iptv-org
 Local & other	Natick Public Access Channel	US	NatickPublicAccessChannel.us@SD	iptv-org
 Local & other	NBC 1	NA	NBC1.na@SD	iptv-org
-Local & other	NBC KJRH-TV	US	NBC.us@KJRHTV	iptv-org
-Local & other	NBC KNTV	US	NBC.us@KNTV	iptv-org
-Local & other	NBC KOAA-TV	US	NBC.us@KOAATV	iptv-org
-Local & other	NBC KRIS-TV	US	NBC.us@KRISTV	iptv-org
-Local & other	NBC KSBY	US	NBC.us@KSBY	iptv-org
-Local & other	NBC KSHB-TV	US	NBC.us@KSHBTV	iptv-org
-Local & other	NBC KTVH-DT	US	NBC.us@KTVHDT	iptv-org
-Local & other	NBC KXAS-TV	US	NBC.us@KXASTV	iptv-org
 Local & other	NBC TV	PG	NBCTV.pg@SD	iptv-org
-Local & other	NBC WBTS-CD	US	NBC.us@WBTSCD	iptv-org
-Local & other	NBC WGBA-TV	US	NBC.us@WGBATV	iptv-org
-Local & other	NBC WHEC-TV	US	NBC.us@WHECTV	iptv-org
-Local & other	NBC WJAR	US	NBC.us@WJAR	iptv-org
-Local & other	NBC WKYC	US	NBC.us@WKYC	iptv-org
-Local & other	NBC WMAQ-TV	US	NBC.us@WMAQTV	iptv-org
-Local & other	NBC WMC-TV	US	NBC.us@WMCTV	iptv-org
-Local & other	NBC WMGT-TV	US	NBC.us@WMGTTV	iptv-org
-Local & other	NBC WNYT	US	NBC.us@WNYT	iptv-org
-Local & other	NBC WPTV-TV	US	NBC.us@WPTVTV	iptv-org
-Local & other	NBC WPXI	US	NBC.us@WPXI	iptv-org
-Local & other	NBC WSMV-TV	US	NBC.us@WSMVTV	iptv-org
-Local & other	NBC WTMJ-TV	US	NBC.us@WTMJTV	iptv-org
-Local & other	NBC WTVJ	US	NBC.us@WTVJ	iptv-org
-Local & other	NBC WVIT	US	NBC.us@WVIT	iptv-org
 Local & other	NBT World	TH	NBTWorld.th@SD	iptv-org
 Local & other	NCM Government & Politics Channel	US	NCMGovernmentPoliticsChannel.us@SD	iptv-org
 Local & other	NCM Main Channel	US	NCMMainChannel.us@SD	iptv-org
@@ -884,15 +669,12 @@ Local & other	Oireachtas TV Dail Eireann	IE	OireachtasTVDailEireann.ie@SD	iptv-o
 Local & other	Oireachtas TV Seanad Eireann	IE	OireachtasTVSeanadEireann.ie@SD	iptv-org
 Local & other	Olelo 49	US	Olelo49.us@SD	iptv-org
 Local & other	Olelo 54	US	Olelo54.us@SD	iptv-org
-Local & other	One 31	TH	One31.th@SD	iptv-org
 Local & other	Ontario Parliamentary Network	CA	OntarioParliamentaryNetwork.ca@SD	iptv-org
 Local & other	Ontario Public Access Channel	US	OntarioPublicAccessChannel.us@SD	iptv-org
 Local & other	Orange Government Access TV	US	OrangeGovernmentAccessTV.us@SD	iptv-org
 Local & other	OSBC TV	NG	OSBCTV.ng@SD	iptv-org
-Local & other	OTV (Lebanon)	LB	OTV.lb@SD	iptv-org
 Local & other	Overcomers TV	US	OvercomersTV.us@SD	iptv-org
 Local & other	Pacific Island Network	US	PacificIslandNetwork.us@HD	iptv-org
-Local & other	Parliament TV (New Zealand)	NZ	ParliamentTV.nz@SD	iptv-org
 Local & other	Pasco TV	US	PascoTV.us@SD	iptv-org
 Local & other	PBC TV Channel 20	US	PBCTVChannel20.us@SD	iptv-org
 Local & other	PCT Channel 26	US	PCTChannel26.us@SD	iptv-org
@@ -925,9 +707,6 @@ Local & other	Rocky Hill Channel 16	US	RockyHillChannel16.us@SD	iptv-org
 Local & other	ROV TV	ZA	ROVTV.za@SD	iptv-org
 Local & other	RTB Go	BN	RTBGo.bn@SD	iptv-org
 Local & other	RTB Sukmaindera	BN	RTBSukmaindera.bn@SD	iptv-org
-Local & other	RTHK TV 32	HK	RTHKTV32.hk@SD	Free-TV
-Local & other	RTHK TV 33	HK	RTHKTV33.hk@SD	iptv-org
-Local & other	RTHK TV 34	HK	RTHKTV34.hk@SD	iptv-org
 Local & other	RTNB TV	BI	RTNBTV.bi@SD	iptv-org
 Local & other	RTR-Planeta US	RU	RTRPlaneta.ru@US	iptv-org
 Local & other	RVTV	US	RVTV.us@HD	iptv-org
@@ -956,9 +735,7 @@ Local & other	SMCTV Channel 23	US	SMCTVChannel23.us@SD	iptv-org
 Local & other	SMCTV Channel 25	US	SMCTVChannel25.us@SD	iptv-org
 Local & other	Sound View Community Media	US	SoundViewCommunityMedia.us@SD	iptv-org
 Local & other	Space Science Now	US	SpaceScienceNow.us@SD	iptv-org
-Local & other	Spark TV (United Kingdom)	UK	SparkTV.uk@SD	iptv-org
 Local & other	SPTV	US	SPTV.us@SD	iptv-org
-Local & other	SRF info	CH	SRFinfo.ch@SD	iptv-org
 Local & other	Stockton Gov TV	US	StocktonGovTV.us@SD	iptv-org
 Local & other	Story Television KPVM-LD	US	StoryTelevision.us@KPVMLD	iptv-org
 Local & other	Story Television WCIU-TV	US	StoryTelevision.us@WCIUTV	iptv-org
@@ -970,31 +747,21 @@ Local & other	TAP TV Channel 23	US	TAPTVChannel23.us@SD	iptv-org
 Local & other	TAP TV Channel 24	US	TAPTVChannel24.us@SD	iptv-org
 Local & other	TAP TV Channel 25	US	TAPTVChannel25.us@SD	iptv-org
 Local & other	TBCN	US	TBCN.us@SD	iptv-org
-Local & other	TBN Armenia	US	TBNArmenia.us@SD	iptv-org
-Local & other	TBN Polska	PL	TBNPolska.pl@SD	iptv-org
 Local & other	TBN Ukraine	US	TBNUkraine.us@SD	iptv-org
-Local & other	TED	US	TED.us@SD	iptv-org
-Local & other	TELE 5	DE	TELE5.de@SD	iptv-org
 Local & other	Tele Pam	US	TelePam.us@SD	iptv-org
 Local & other	Tele Regency TV	NG	TeleRegencyTV.ng@SD	iptv-org
 Local & other	Telearuba	AW	Telearuba.aw@SD	iptv-org
 Local & other	Temecula TV	US	TemeculaTV.us@SD	iptv-org
 Local & other	Tempe 11	US	Tempe11.us@SD	iptv-org
-Local & other	TFX	FR	TFX.fr@SD	iptv-org
 Local & other	The Burbank Channel	US	TheBurbankChannel.us@SD	iptv-org
 Local & other	The City of Marina	US	TheCityofMarina.us@SD	iptv-org
 Local & other	The Cowboy Channel Canada	CA	TheCowboyChannelCanada.ca@SD	iptv-org
-Local & other	The CW WWBT	US	TheCW.us@WWBT	iptv-org
 Local & other	The Monterey Channel	US	TheMontereyChannel.us@SD	iptv-org
 Local & other	The Parliamentary Channel	BS	TheParliamentaryChannel.bs@SD	iptv-org
 Local & other	The Peninsula Channel	US	ThePeninsulaChannel.us@SD	iptv-org
-Local & other	TheGrio TV FAST	US	TheGrioTV.us@FAST	iptv-org
 Local & other	Thornton 8	US	Thornton8.us@SD	iptv-org
-Local & other	TLN KQSL	CA	TLN.ca@KQSL	iptv-org
 Local & other	TNL TV	LK	TNLTV.lk@SD	iptv-org
-Local & other	TNN16	TH	TNN16.th@SD	iptv-org
 Local & other	Tooro TV	UG	TooroTV.ug@SD	iptv-org
-Local & other	TOP Barca	PL	TOPBarca.pl@SD	Free-TV
 Local & other	Trigger	ZA	Trigger.za@SD	iptv-org
 Local & other	TSTV	US	TSTV.us@SD	iptv-org
 Local & other	Turkmenistan	TM	Turkmenistan.tm@SD	Free-TV
@@ -1008,29 +775,21 @@ Local & other	TV10	RW	TV10.rw@SD	iptv-org
 Local & other	TV3 (Ghana)	GH	TV3.gh@SD	iptv-org
 Local & other	TV3 (Samoa)	WS	TV3.ws@SD	iptv-org
 Local & other	TVC (Nigeria)	NG	TVC.ng@SD	iptv-org
-Local & other	TVE Internacional Europe	ES	TVEInternacionalEurope.es@SD	iptv-org
-Local & other	TVE Internacional Europe HD	ES	TVEInternacionalEurope.es@HD	iptv-org
 Local & other	TVJ	JM	TVJ.jm@SD	iptv-org
 Local & other	TVRI World	ID	TVRIWorld.id@SD	iptv-org
-Local & other	TVS Select Network	US	TVSSelectNetwork.us@SD	iptv-org
 Local & other	TVS Television Network	US	TVSTelevisionNetwork.us@SD	iptv-org
 Local & other	TVSA Government Channel	US	TVSAGovernmentChannel.us@SD	iptv-org
 Local & other	TVSA Public Channel	US	TVSAPublicChannel.us@SD	iptv-org
-Local & other	Twoja.TV	PL	TwojaTV.pl@SD	Free-TV
 Local & other	UTV Africa	NG	UTVAfrica.ng@SD	iptv-org
-Local & other	Vatican Media	VA	VaticanMedia.va@SD	iptv-org
 Local & other	VCAT	US	VCAT.us@SD	iptv-org
 Local & other	Vegas Life TV	US	VegasLifeTV.us@HD	iptv-org
-Local & other	Vietnam Today	VN	VietnamToday.vn@HD	iptv-org
 Local & other	VSCTV	US	VSCTV.us@SD	iptv-org
 Local & other	VSiN	US	VSiN.us@SD	iptv-org
-Local & other	VTV1 HD	VN	VTV1.vn@HD	iptv-org
 Local & other	WACX 55.1	US	WACX551.us@SD	iptv-org
 Local & other	Waffi TV	NG	WaffiTV.ng@SD	Free-TV
 Local & other	Wap TV	NG	WapTV.ng@SD	iptv-org
 Local & other	WATC-DT 57.1	US	WATCDT571.us@HD	iptv-org
 Local & other	WATC-DT 57.2	US	WATCDT572.us@HD	iptv-org
-Local & other	WBTV 64.1	US	WBTV641.us@HD	iptv-org
 Local & other	WCOT	US	WCOT.us@SD	iptv-org
 Local & other	WeHoTV	US	WeHoTV.us@SD	iptv-org
 Local & other	Whiplash	US	Whiplash.us@HD	iptv-org
@@ -1048,11 +807,9 @@ Local & other	YouDotGov	US	YouDotGov.us@SD	iptv-org
 Local & other	Yuma Channel 72	US	YumaChannel72.us@SD	iptv-org
 Local & other	Yuma Channel 73	US	YumaChannel73.us@SD	iptv-org
 Local & other	Yuma77	US	Yuma77.us@SD	iptv-org
-Local & other	Zee TV Asia Pacific	SG	ZeeTVAsiaPacific.sg@SD	iptv-org
 Local & other	ZNS-TV	BS	ZNSTV.bs@SD	iptv-org
 Motoring	30A We Love Cars	US	30AWeLoveCars.us@SD	iptv-org
 Motoring	Canal Motor	NO	CanalMotor.no@SD	iptv-org
-Motoring	Choppertown	US	Choppertown.us@SD	iptv-org
 Motoring	Rally TV	US	RallyTV.us@SD	iptv-org
 Motoring	REV'N Action	US	REVNAction.us@SD	iptv-org
 Movies	30A TV Classic Movies	US	30ATVClassicMovies.us@SD	iptv-org
@@ -1061,50 +818,29 @@ Movies	Allo Cine	CM	AlloCine.cm@SD	iptv-org
 Movies	Aneflix Live	US	AneflixLive.us@HD	iptv-org
 Movies	ARTFLIX Movie Classics	US	ARTFLIXMovieClassics.us@SD	iptv-org
 Movies	AXN CEE Romania	ES	AXNCEE.es@Romania	iptv-org
-Movies	Cinevault 80s	US	Cinevault80s.us@SD	iptv-org
 Movies	CTB Perth Movies Channel	AU	CTBPerthMoviesChannel.au@SD	iptv-org
-Movies	DUST	US	DUST.us@SD	iptv-org
 Movies	FILMBOX+ Comedy Romania	PL	FILMBOXPlusComedy.pl@Romania	iptv-org
 Movies	FILMBOX+ Emotion Adria	PL	FILMBOXPlusEmotion.pl@Adria	iptv-org
 Movies	FILMBOX+ Festival HD	PL	FILMBOXPlusFestival.pl@HD	iptv-org
 Movies	FILMBOX+ Hits Adria	PL	FILMBOXPlusHits.pl@Adria	iptv-org
 Movies	FILMBOX+ Love & Crime Adria	PL	FILMBOXPlusLoveCrime.pl@Adria	iptv-org
 Movies	FILMBOX+ Love & Crime Romania	PL	FILMBOXPlusLoveCrime.pl@Romania	iptv-org
-Movies	FilmRise Forensic Files	US	FilmRiseForensicFiles.us@SD	iptv-org
 Movies	iFilm English	IR	iFilmEnglish.ir@SD	Free-TV
 Movies	Indywood TV	IN	IndywoodTV.in@SD	iptv-org
 Movies	Magnificent Movies Network	US	MagnificentMoviesNetwork.us@SD	iptv-org
-Movies	MBC Bollywood	AE	MBCBollywood.ae@SD	Free-TV
 Movies	Mega Extreno HD	US	MegaExtrenoHD.us@HD	iptv-org
-Movies	Movies Action	SA	MoviesAction.sa@SD	iptv-org
-Movies	Movies Thriller	SA	MoviesThriller.sa@SD	iptv-org
 Movies	My Cinema	ID	MyCinema.id@SD	iptv-org
 Movies	My Cinema Europe	CH	MyCinemaEurope.ch@SD	iptv-org
-Movies	MyTime Movie Network (United Kingdom)	UK	MyTimeMovieNetwork.uk@SD	iptv-org
 Movies	NOST	US	NOST.us@SD	iptv-org
 Movies	Patefona TV	IL	PatefonaTV.il@SD	iptv-org
 Movies	Riah TV	US	RiahTV.us@HD	iptv-org
 Movies	SkyShowtime 1	RO	SkyShowtime1.ro@HD	iptv-org
 Movies	SkyShowtime 2	RO	SkyShowtime2.ro@HD	iptv-org
-Movies	TCM West	US	TCM.us@West	iptv-org
 Movies	The Loop	US	TheLoop.us@SD	iptv-org
 Movies	Timeless TV	US	TimelessTV.us@SD	iptv-org
 Movies	TVCARiB Cinema	SX	TVCARiBCinema.sx@SD	iptv-org
-Movies	TVS Cipher Network	US	TVSCipherNetwork.us@SD	iptv-org
-Movies	TVS Classic Movies	US	TVSClassicMovies.us@SD	iptv-org
-Movies	TVS Drive In Movie	US	TVSDriveInMovie.us@SD	iptv-org
-Movies	TVS Film Noir Network	US	TVSFilmNoirNetwork.us@SD	iptv-org
-Movies	TVS Hollywood History	US	TVSHollywoodHistory.us@SD	iptv-org
-Movies	TVS Mainstreet	US	TVSMainstreet.us@SD	iptv-org
-Movies	TVS Nostalgia	US	TVSNostalgia.us@SD	iptv-org
-Movies	TVS Nostalgia Movies	US	TVSNostalgiaMovies.us@SD	iptv-org
 Movies	TVS Pet Parade Network	US	TVSPetParadeNetwork.us@SD	iptv-org
-Movies	TVS Quiz Show Network	US	TVSQuizShowNetwork.us@SD	iptv-org
 Movies	TVS Talk Network	US	TVSTalkNetwork.us@SD	iptv-org
-Movies	TVS Tally Ho	US	TVSTallyHo.us@SD	iptv-org
-Movies	TVS Tavern	US	TVSTavern.us@SD	iptv-org
-Movies	TVS Western Movie	US	TVSWesternMovie.us@SD	iptv-org
-Movies	Warner TV Asia	US	WarnerTVAsia.us@SD	iptv-org
 Movies	Whiplash Cinema	US	WhiplashCinema.us@SD	iptv-org
 Music	30A Music	US	30AMusic.us@SD	iptv-org
 Music	98.1 Pearl FM	SX	981PearlFM.sx@SD	iptv-org
@@ -1124,7 +860,6 @@ Music	Cool FM 98.9	AW	CoolFM989.aw@SD	iptv-org
 Music	DanceTV Deep House District	EE	DanceTVDeepHouseDistrict.ee@SD	iptv-org
 Music	DanceTV EDM Mainstage	EE	DanceTVEDMMainstage.ee@SD	iptv-org
 Music	DanceTV Minimal Tech	EE	DanceTVMinimalTech.ee@SD	iptv-org
-Music	Deluxe Dance	DE	DeluxeDance.de@SD	Free-TV
 Music	DG:Radio	AU	DGRadio.au@HD	iptv-org
 Music	Fame95 FM	JM	Fame95FM.jm@SD	iptv-org
 Music	Galaxy TV (Uganda)	UG	GalaxyTV.ug@SD	iptv-org
@@ -1135,11 +870,8 @@ Music	HMTV (Nigeria)	NG	HMTV.ng@SD	iptv-org
 Music	Hype Visual Radio	NL	HypeVisualRadio.nl@SD	iptv-org
 Music	JooMusic	PK	JooMusic.pk@SD	iptv-org
 Music	LIVExLIVE	US	LIVExLIVE.us@SD	iptv-org
-Music	MBC FM	AE	MBCFM.ae@SD	iptv-org
 Music	MBC Loud	SA	MBCLoud.sa@SD	iptv-org
 Music	Music Box Polska Ukraine	PL	MusicBoxPolska.pl@Ukraine	iptv-org
-Music	MuzzOne	KZ	MuzzOne.kz@SD	iptv-org
-Music	Party Mix HD	RO	PartyMix.ro@HD	iptv-org
 Music	Pleasant Programming	US	PleasantProgramming.us@HD	iptv-org
 Music	Power 101.7 FM	AW	Power1017FM.aw@SD	iptv-org
 Music	Qwest TV Jazz & Beyond	FR	QwestTVJazzBeyond.fr@SD	iptv-org
@@ -1168,12 +900,6 @@ Music	TVS Music Network	US	TVSMusicNetwork.us@SD	iptv-org
 Music	TZiK	FR	TZiK.fr@SD	iptv-org
 Music	VAM TV	CW	VAMTV.cw@SD	iptv-org
 Music	Vantage Base	EE	VantageBase.ee@SD	iptv-org
-Music	Vantage Classic	EE	VantageClassic.ee@HD	iptv-org
-Music	Vantage Dance	EE	VantageDance.ee@HD	iptv-org
-Music	Vantage Music	EE	VantageMusic.ee@HD	iptv-org
-Music	Vantage Music UK	EE	VantageMusic.ee@UK	iptv-org
-Music	Vantage Rock	EE	VantageRock.ee@HD	iptv-org
-Music	Vevo Retro Rock	US	VevoRetroRock.us@SD	iptv-org
 Music	VH010	US	VH010.us@HD	iptv-org
 Music	Video Mix TV	US	VideoMixTV.us@SD	iptv-org
 Music	VIP TV	AW	VIPTV.aw@SD	iptv-org
@@ -1187,7 +913,6 @@ News	2GB	AU	2GB.au@SD	iptv-org
 News	30A Lionel Nation	US	30ALionelNation.us@SD	iptv-org
 News	3AW	AU	3AW.au@SD	iptv-org
 News	6PR	AU	6PR.au@SD	iptv-org
-News	A News	TR	ANews.tr@SD	iptv-org
 News	Abante TV	PH	AbanteTV.ph@HD	iptv-org
 News	ABC News Live 10	US	ABCNewsLive10.us@SD	iptv-org
 News	ABC News Live 2	US	ABCNewsLive2.us@SD	iptv-org
@@ -1202,36 +927,27 @@ News	ACN TV	CM	ACNTV.cm@SD	iptv-org
 News	Afghanistan International	UK	AfghanistanInternational.uk@SD	iptv-org
 News	Africa 24 English	FR	Africa24English.fr@SD	iptv-org
 News	Afrique Media	CM	AfriqueMedia.cm@SD	iptv-org
-News	Al Arabiya English	SA	AlArabiyaEnglish.sa@SD	iptv-org
 News	AL24 News	DZ	AL24News.dz@SD	iptv-org
 News	Antena 3 Constanta	RO	Antena3Constanta.ro@SD	iptv-org
-News	Arirang UN	KR	ArirangUN.kr@SD	iptv-org
 News	BEK News	US	BEKNews.us@SD	iptv-org
 News	Belarus-24	BY	Belarus24.by@SD	iptv-org
 News	Belarus-24 HD	BY	Belarus24.by@HD	iptv-org
 News	Botflix News Network	US	BotflixNewsNetwork.us@HD	iptv-org
 News	BX Inform	US	BXInform.us@SD	iptv-org
-News	CBS News	US	CBSNews.us	Free-TV
-News	CBS News Philly	US	CBSNewsPhilly.us@SD	iptv-org
 News	Channel8	IQ	Channel8.iq@SD	iptv-org
 News	Channels TV	NG	ChannelsTV.ng@SD	iptv-org
 News	CityNews Calgary	CA	CityNewsCalgary.ca@SD	iptv-org
 News	CityNews Edmonton	CA	CityNewsEdmonton.ca@SD	iptv-org
 News	CityNews Toronto	CA	CityNewsToronto.ca@SD	iptv-org
 News	CityNews Vancouver	CA	CityNewsVancouver.ca@SD	iptv-org
-News	CNA International	SG	CNAInternational.sg@SD	iptv-org
-News	CP24	CA	CP24.ca@SD	iptv-org
 News	DHA	TR	DHA.tr@SD	iptv-org
 News	Dijlah TV	IQ	DijlahTV.iq@SD	Free-TV
 News	Dunya News UK	UK	DunyaNewsUK.uk@SD	iptv-org
-News	DW	DE	DWEnglish.de	Free-TV
-News	DW English	DE	DW.de@English	iptv-org
 News	EAC News TV	KH	EACNewsTV.kh@SD	iptv-org
 News	Euronews English			iptv-org
 News	Galaxy TV (Nigeria)	NG	GalaxyTV.ng@SD	iptv-org
 News	Global News	CA	GlobalNews.ca	Free-TV
 News	Guardian Talk Radio	BS	GuardianTalkRadio.bs@SD	iptv-org
-News	India Ahead	IN	IndiaAhead.in@SD	iptv-org
 News	Iran Press	IR	IranPress.ir@SD	iptv-org
 News	Le Monde en 24h	CD	LeMondeen24h.cd@SD	iptv-org
 News	Lindell TV	US	LindellTV.us@SD	iptv-org
@@ -1244,8 +960,6 @@ News	News12+ Connecticut	US	News12PlusConnecticut.us@HD	iptv-org
 News	News12+ Hudson Valley	US	News12PlusHudsonValley.us@HD	iptv-org
 News	News12+ Long Island	US	News12PlusLongIsland.us@HD	iptv-org
 News	News12+ New Jersey	US	News12PlusNewJersey.us@HD	iptv-org
-News	News12+ New York	US	News12PlusNewYork.us@HD	iptv-org
-News	Northeast Live	IN	NortheastLive.in@HD	iptv-org
 News	NTD TV English	US	NTDTVEnglish.us@USA	iptv-org
 News	NTD TV English UK	US	NTDTVEnglish.us@UK	iptv-org
 News	NW Info 2	TG	NWInfo2.tg@SD	iptv-org
@@ -1253,7 +967,6 @@ News	Payvand TV (United States)	US	PayvandTV.us@SD	iptv-org
 News	Press TV	IR	PressTV.ir@SD	iptv-org
 News	Prudent Media	IN	PrudentMedia.in@SD	iptv-org
 News	PSM News	MV	PSMNews.mv@SD	iptv-org
-News	RT India	IN	RTIndia.in@HD	iptv-org
 News	RTHK TV 35	HK	RTHKTV35.hk@HD	iptv-org
 News	SABC Lehae	ZA	SABCLehae.za@SD	iptv-org
 News	SABC News	GH	SABCNews.gh	Free-TV
@@ -1273,8 +986,6 @@ News	Top Stories by Newsy	US	TopStoriesbyNewsy.us@SD	iptv-org
 News	UN Web TV	US	UNWebTV.us@SD	iptv-org
 News	VoA TV	US	VoATV.us@SD	iptv-org
 News	W14DK-D 14.2	US	W14DKD142.us@SD	iptv-org
-News	WFTS-TV 32.1	US	WFTSTV321.us@HD	iptv-org
-News	WPLG 10.1	US	WPLG101.us@HD	iptv-org
 News	WSOC Now	US	WSOCNow.us@SD	iptv-org
 Series & comedy	30A Ridiculous TV	US	30ARidiculousTV.us@SD	iptv-org
 Series & comedy	Adult Swim Black Jesus	US	AdultSwimBlackJesus.us@SD	iptv-org
@@ -1283,22 +994,13 @@ Series & comedy	Adult Swim The Eric Andre Show	US	AdultSwimTheEricAndreShow.us@S
 Series & comedy	Adult Swim Your Pretty Face Is Going To Hell	US	AdultSwimYourPrettyFaceIsGoingToHell.us@SD	iptv-org
 Series & comedy	AFV	US	AFV.us@SD	iptv-org
 Series & comedy	Camera Smile TV	US	CameraSmileTV.us@SD	iptv-org
-Series & comedy	Comedie+	FR	ComediePlus.fr@SD	iptv-org
-Series & comedy	Doctor Who Classic	US	DoctorWhoClassic.us@US	iptv-org
-Series & comedy	Dry Bar Comedy+	US	DryBarComedyPlus.us@SD	iptv-org
 Series & comedy	Humor Mill	US	HumorMill.us@SD	iptv-org
-Series & comedy	Kevin Hart's LOL! Network	US	KevinHartsLOLNetwork.us@SD	iptv-org
-Series & comedy	Sci Fi (Serbia)	RS	SciFi.rs@SD	iptv-org
 Series & comedy	Telecyan	US	Telecyan.us@HD	iptv-org
 Series & comedy	The Chat Show Channel	UK	TheChatShowChannel.uk@SD	iptv-org
 Series & comedy	True Crime Network	US	TrueCrimeNetwork.us@SD	iptv-org
-Series & comedy	TVS Comedy Network	US	TVSComedyNetwork.us@SD	iptv-org
 Shopping	30A The Beach Show	US	30ATheBeachShow.us@SD	iptv-org
 Shopping	Gem Shopping Network	US	GemShoppingNetwork.us@SD	iptv-org
-Shopping	GS Shop	KR	GSShop.kr@SD	iptv-org
-Shopping	Jewelry TV	US	JewelryTV.us@SD	iptv-org
 Shopping	Jewelry TV 2	US	JewelryTV2.us@SD	iptv-org
-Shopping	OnTV4U	US	OnTV4U.us@SD	iptv-org
 Shopping	TVS Consumer Direct	US	TVSConsumerDirect.us@SD	iptv-org
 Shopping	TVSN	AU	TVSN.au@SD	iptv-org
 Shopping	TVSN Beauty	AU	TVSNBeauty.au@SD	iptv-org
@@ -1307,44 +1009,26 @@ Sports	AntenaPlay Events	RO	AntenaPlayEvents.ro@SD	iptv-org
 Sports	BEK Sports West	US	BEKSports.us@West	iptv-org
 Sports	Eurosport 1 UK	FR	Eurosport1.fr@UK	iptv-org
 Sports	Eurosport 2 UK	FR	Eurosport2.fr@UK	iptv-org
-Sports	F1 Channel	IE	F1Channel.ie@US	iptv-org
-Sports	FB TV	TR	FBTV.tr@SD	iptv-org
-Sports	FIFA+ United States	UK	FIFAPlus.uk@UnitedStates	iptv-org
-Sports	FightBox	NL	FightBox.nl@SD	iptv-org
-Sports	FightBox HD	NL	FightBox.nl@HD	iptv-org
 Sports	FITE 24/7	US	FITE247.us@SD	iptv-org
 Sports	FloHockey	US	FloHockey.us@HD	iptv-org
-Sports	Fox Sports 2	US	FoxSports2.us@HD	iptv-org
 Sports	FUEL TV AU	PT	FUELTV.pt@AU	iptv-org
 Sports	Game+	CA	GamePlus.ca@SD	iptv-org
-Sports	Golf Channel (United States)	US	GolfChannel.us@SD	iptv-org
 Sports	Kozoom TV	FR	KozoomTV.fr@SD	iptv-org
 Sports	KTV Sport	KW	KTVSport.kw@SD	iptv-org
 Sports	Lacrosse TV	US	LacrosseTV.us@SD	iptv-org
-Sports	MMA-TV.com	RU	MMATVcom.ru@SD	iptv-org
 Sports	Mpira TV	MW	MpiraTV.mw@SD	iptv-org
-Sports	Nautical Channel	IT	NauticalChannel.it@SD	iptv-org
 Sports	NHL AntenaPlay	RO	NHLAntenaPlay.ro@SD	iptv-org
-Sports	Oman Sports TV	OM	OmanSportsTV.om@SD	iptv-org
-Sports	Sharjah Sports	AE	SharjahSports.ae@SD	iptv-org
 Sports	SKI TV	CH	SKITV.ch@SD	iptv-org
 Sports	Sport (Kyrgyzstan)	KG	Sport.kg@SD	iptv-org
 Sports	Strongman			
 Sports	Strongman UK	US	Strongman.us@UK	iptv-org
 Sports	The Cycling Channel	AT	TheCyclingChannel.at@SD	iptv-org
 Sports	TVS Bowling Network	US	TVSBowlingNetwork.us@SD	iptv-org
-Sports	TVS Boxing	US	TVSBoxing.us@SD	iptv-org
-Sports	TVS Classic Sports	US	TVSClassicSports.us@SD	iptv-org
 Sports	TVS Sports	US	TVSSports.us@SD	iptv-org
 Sports	TVS Sports Bureau	US	TVSSportsBureau.us@SD	iptv-org
-Sports	TVS Turbo	US	TVSTurbo.us@SD	iptv-org
-Sports	TVS Women Sports	US	TVSWomenSports.us@SD	iptv-org
 Sports	Willow	US	Willow.us@SD	iptv-org
-UK	GemsTV	UK	GemsTV.uk	Free-TV
-UK	Hobby Maker	UK	HobbyMaker.uk	Free-TV
 USA	Botflix Radioo	US		Free-TV
 USA	Botflix TV	US		Free-TV
-USA	CBS News	US	CBSNews.us	Free-TV
 USA	Docurama	US	Docurama.us	Free-TV
 USA	FOX Live Now	US	FOXLiveNow.us	Free-TV
 USA	Music Channel	US	Boni-Records.com.us	Free-TV
@@ -1355,5 +1039,4 @@ Weather	NorCast Weather	US	NorCastWeather.us@HD	iptv-org
 Weather	Sky News Weather	UK	SkyNewsWeather.uk@SD	Free-TV
 🎄 Christmas	Stingray Holiday Hits	CA	StingrayHolidayHits.ca@SD	iptv-org
 🎄 Christmas	Vantage Xmas	EE	VantageXmas.ee@SD	iptv-org
-📺 Freeview	Hobby Maker	UK	HobbyMaker.uk	Free-TV
 📺 Freeview	POP	UK	Pop.uk	Free-TV
