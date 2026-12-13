@@ -8,6 +8,8 @@ TV guides for the ALL Stars channels that the usual guides miss.
 - `grab/wanted.tsv`: channels whose programmes are downloaded every day from TV listings sites with the
   [iptv-org/epg](https://github.com/iptv-org/epg) grabber (3 days ahead). The result is
   `grabbed.xml.gz` on the `guides` branch.
+- `scrape/sources.tsv`: channels whose own published schedule is read every day by `scrape/scrape.py`
+  (Cablecast town channels, Adult Swim streams). The result is `scraped.xml.gz` on the `guides` branch.
 - `hints.tsv`: guides found by hand, added once they have programmes.
 - `report.md`: what the last daily check found.
 
@@ -20,3 +22,4 @@ are never changed.
 Files for the apps:
 - `https://raw.githubusercontent.com/olnetuk-beep/allstars-epg/main/guide-map.tsv`
 - `https://raw.githubusercontent.com/olnetuk-beep/allstars-epg/guides/grabbed.xml.gz`
+- `https://raw.githubusercontent.com/olnetuk-beep/allstars-epg/guides/scraped.xml.gz`

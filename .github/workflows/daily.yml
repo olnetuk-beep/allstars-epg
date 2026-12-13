@@ -41,23 +41,34 @@ jobs:
           gzip -9 -f "$GITHUB_WORKSPACE/guides/grabbed.xml"
           ls -la "$GITHUB_WORKSPACE/guides"
 
+      # 1b. Read the schedules some channels publish themselves (scrape/sources.tsv), 2 days ahead
+      - name: Scrape schedules
+        continue-on-error: true
+        run: python3 scrape/scrape.py
+
       # 2. Look for guides for the channels that still have none, and add them to guide-map.tsv
       - name: Look for new guides
         run: python3 update.py
 
-      # 3. Publish today's grabbed guide on the "guides" branch (only the newest copy is kept)
-      - name: Publish grabbed guide
-        if: hashFiles('guides/grabbed.xml.gz') != ''
+      # 3. Publish today's guides on the "guides" branch (only the newest copy of each is kept;
+      #    a guide that came out almost empty today keeps yesterday's copy)
+      - name: Publish guides
         run: |
-          if [ "$(zcat guides/grabbed.xml.gz | grep -c '<programme')" -lt 100 ]; then
-            echo "Grab gave almost nothing, keeping yesterday's guide"; exit 0
-          fi
-          rm -rf /tmp/pub && mkdir /tmp/pub && cp guides/grabbed.xml.gz /tmp/pub/
+          rm -rf /tmp/pub
+          git clone -q --depth 1 -b guides "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" /tmp/pub || mkdir -p /tmp/pub
+          for f in grabbed scraped; do
+            if [ -f "guides/$f.xml.gz" ] && [ "$(zcat "guides/$f.xml.gz" | grep -c '<programme')" -ge 100 ]; then
+              cp "guides/$f.xml.gz" /tmp/pub/
+            else
+              echo "$f guide gave almost nothing today, keeping yesterday's"
+            fi
+          done
           cd /tmp/pub
-          git init -q -b guides
+          ls *.xml.gz >/dev/null 2>&1 || exit 0
+          rm -rf .git && git init -q -b guides
           git config user.name "allstars-epg bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add grabbed.xml.gz
+          git add *.xml.gz
           git commit -q -m "Guide $(date -u +%Y-%m-%d)"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" guides
 

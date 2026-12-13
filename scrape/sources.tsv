@@ -1,0 +1,75 @@
+# Channels whose programmes are scraped every day from the channel's own schedule. group<TAB>channel<TAB>method<TAB>where
+Documentary & science	BX Arts	cablecast	reflect-stream-bronxnet.cablecast.tv 3
+Documentary & science	BX Culture	cablecast	reflect-stream-bronxnet.cablecast.tv 4
+Documentary & science	CMAC 2	cablecast	reflect-vod-cmac.cablecast.tv 2
+Documentary & science	CreaTV Channel 28	cablecast	reflect-creatv.cablecast.tv 5
+Documentary & science	Detroit Channel 22	cablecast	reflect-detroit-vod.cablecast.tv 2
+Documentary & science	HCTV Educational Access Channel	cablecast	reflect-hudsonctv.cablecast.tv 2
+Documentary & science	HKTV	cablecast	reflect-hktv.cablecast.tv 1
+Documentary & science	LA36	cablecast	reflect-channel36-la.cablecast.tv 1
+Documentary & science	Monroe Community Media Education Channel	cablecast	reflect-monroe-public-access.cablecast.tv 2
+Documentary & science	MSTV	cablecast	reflect-mcsb-vod.cablecast.tv 1
+Documentary & science	NCM Educational & Kids Channel	cablecast	reflect-npa.cablecast.tv 2
+Documentary & science	NYXT	cablecast	reflect-stream-bronxnet.cablecast.tv 7
+Documentary & science	St Lucie Public Schools	cablecast	reflect-stlucie-ps-fl.cablecast.tv 1
+Faith	BX Inspire	cablecast	reflect-stream-bronxnet.cablecast.tv 6
+Local & other	Access 19	cablecast	reflect-montgomerycommunitymedia.cablecast.tv 1
+Local & other	Access Sacramento Channel 17	cablecast	reflect-access-sacramento.cablecast.tv 2
+Local & other	Access Tuolumne	cablecast	reflect-tuolumne.cablecast.tv 1
+Local & other	BIG Civic Channel	cablecast	reflect-brookline-interactive-group.cablecast.tv 2
+Local & other	BIG Community Channel	cablecast	reflect-brookline-interactive-group.cablecast.tv 1
+Local & other	BX Omni	cablecast	reflect-stream-bronxnet.cablecast.tv 1
+Local & other	CCX1	cablecast	reflect-ccx.cablecast.tv 6
+Local & other	Channel 18 GAC	cablecast	reflect-channel18vod-springfield-il-us.cablecast.tv 2
+Local & other	City of Fairfield Channel 26	cablecast	reflect-fairfield-ca.cablecast.tv 1
+Local & other	City of Loveland TV	cablecast	reflect-cityofloveland-co.cablecast.tv 1
+Local & other	City of Monroe Government Channel	cablecast	reflect-monroe-mi-ci.cablecast.tv 1
+Local & other	CMAC 1	cablecast	reflect-vod-cmac.cablecast.tv 1
+Local & other	CMAC 3	cablecast	reflect-vod-cmac.cablecast.tv 3
+Local & other	CommunityTV Channel 189	cablecast	reflect-tacm.cablecast.tv 1
+Local & other	Contra Costa TV	cablecast	reflect-contra-costa.cablecast.tv 1
+Local & other	CreaTV Channel 15	cablecast	reflect-creatv.cablecast.tv 1
+Local & other	CreaTV Channel 27	cablecast	reflect-creatv.cablecast.tv 4
+Local & other	CreaTV Channel 30	cablecast	reflect-creatv.cablecast.tv 6
+Local & other	Cruz TV	cablecast	reflect-communitytv.cablecast.tv 2
+Local & other	Detroit Channel 10	cablecast	reflect-detroit-vod.cablecast.tv 1
+Local & other	Detroit Channel 21	cablecast	reflect-detroit-vod.cablecast.tv 3
+Local & other	Detroit Channel 68	cablecast	reflect-detroit-vod.cablecast.tv 4
+Local & other	FC Public Media	cablecast	reflect-fcpublicmedia.cablecast.tv 1
+Local & other	G10TV	cablecast	reflect-jacksonville.cablecast.tv 1
+Local & other	Glendale TV	cablecast	reflect-gtv6-glendale.cablecast.tv 1
+Local & other	HBTV	cablecast	reflect-huntingtonbeach.cablecast.tv 1
+Local & other	HCTV Government Channel	cablecast	reflect-hudsonctv.cablecast.tv 3
+Local & other	HCTV Public Access Channel	cablecast	reflect-hudsonctv.cablecast.tv 1
+Local & other	KBRI-8	cablecast	brightonco.cablecast.tv 1
+Local & other	KFON TV	cablecast	reflect-watchkfon-fontana.cablecast.tv 1
+Local & other	LakeFront TV	cablecast	reflect-lakefront-leesburgflorida.cablecast.tv 6
+Local & other	Monroe Community Media Public Access Channel	cablecast	reflect-monroe-public-access.cablecast.tv 1
+Local & other	Montgomery Channel	cablecast	reflect-montgomerycommunitymedia.cablecast.tv 2
+Local & other	NCM Government & Politics Channel	cablecast	reflect-npa.cablecast.tv 3
+Local & other	NCM Main Channel	cablecast	reflect-npa.cablecast.tv 1
+Local & other	SCVTV	cablecast	reflect-scvtv.cablecast.tv 1
+Local & other	SF Commons 29	cablecast	reflect-bayarea.cablecast.tv 1
+Local & other	SF Commons 76	cablecast	reflect-bayarea.cablecast.tv 2
+Local & other	TBCN	cablecast	reflect-tampa-bay-community.cablecast.tv 1
+Local & other	Temecula TV	cablecast	reflect-temecula.cablecast.tv 1
+Local & other	Thornton 8	cablecast	reflect-thornton.cablecast.tv 1
+Local & other	VSCTV	cablecast	reflect-vsctv.cablecast.tv 1
+Local & other	Willamette Falls Media Center	cablecast	reflect-greater-clackamas-county-tv.cablecast.tv 2
+Local & other	WITN22	cablecast	witn.cablecast.tv 1
+Local & other	YouDotGov	cablecast	reflect-communitytv.cablecast.tv 1
+News	BX Inform	cablecast	reflect-stream-bronxnet.cablecast.tv 5
+News	SC Currents	cablecast	reflect-communitytv.cablecast.tv 3
+Cartoons & kids	Adult Swim Aqua Teen Hunger Force	adultswim	aqua-teen-hunger-force
+Cartoons & kids	Adult Swim Primal	adultswim	primal
+Cartoons & kids	Adult Swim Rick and Morty	adultswim	rick-and-morty
+Cartoons & kids	Adult Swim Robot Chicken	adultswim	robot-chicken
+Cartoons & kids	Adult Swim Samurai Jack	adultswim	samurai-jack
+Cartoons & kids	Adult Swim The Venture Bros	adultswim	the-venture-bros
+Entertainment	Adult Swim Channel 5	adultswim	channel-5
+Entertainment	Adult Swim Infomercials	adultswim	infomercials
+Entertainment	Adult Swim Metalocalypse	adultswim	metalocalypse
+Food, travel & lifestyle	Adult Swim Off The Air	adultswim	off-the-air-smalls
+Series & comedy	Adult Swim Black Jesus	adultswim	black-jesus
+Series & comedy	Adult Swim The Eric Andre Show	adultswim	the-eric-andre-show
+Series & comedy	Adult Swim Your Pretty Face Is Going To Hell	adultswim	your-pretty-face-is-going-to-hell
