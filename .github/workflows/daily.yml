@@ -2,7 +2,10 @@ name: Daily guide check
 
 on:
   schedule:
-    - cron: "30 3 * * *"   # every day, 03:30 UTC
+    # 00:15 London time all year. GitHub only knows UTC, so both times are listed
+    # and the "when" job lets through only the one that is 00:15 in London today.
+    - cron: "15 23 * * *"  # 00:15 London in summer (BST)
+    - cron: "15 0 * * *"   # 00:15 London in winter (GMT)
   workflow_dispatch:        # or run it by hand from the Actions tab
 
 permissions:
@@ -13,7 +16,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  when:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          offset=$(TZ=Europe/London date +%z)
+          go=true
+          if [ -n "$SCHEDULE" ]; then
+            if [ "$offset" = "+0100" ] && [ "$SCHEDULE" != "15 23 * * *" ]; then go=false; fi
+            if [ "$offset" = "+0000" ] && [ "$SCHEDULE" != "15 0 * * *" ]; then go=false; fi
+          fi
+          echo "London offset $offset, schedule '$SCHEDULE', run: $go"
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+
   update:
+    needs: when
+    if: needs.when.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
