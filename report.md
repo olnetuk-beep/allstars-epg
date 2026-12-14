@@ -1,6 +1,6 @@
-# Daily guide check, 13 Dec 2026 18:17 UTC
+# Daily guide check, 14 Dec 2026 19:59 UTC
 
-- Channels with a guide in guide-map.tsv: 1144
+- Channels with a guide in guide-map.tsv: 1409
 - Found today: 0
-- Still without a guide: 965
+- Still without a guide: 1070
 - Guide files read: 106 (5 empty or could not be read)
