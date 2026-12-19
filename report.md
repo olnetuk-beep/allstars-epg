@@ -1,4 +1,4 @@
-# Daily guide check, 18 Dec 2026 05:17 UTC
+# Daily guide check, 19 Dec 2026 05:07 UTC
 
 - Channels with a guide in guide-map.tsv: 1538
 - Found today: 0
